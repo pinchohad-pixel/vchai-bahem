@@ -4,7 +4,13 @@ const { useState: useState_C } = React;
 /* Hebrew contact form is the Havruta WorkForms iframe (submits directly to
    their Monday board). EN/FR/ES/YI still use the native React form below —
    those will be wired to a Monday API in a later session. */
-const HE_WORKFORMS_URL = 'https://forms.monday.com/forms/824e89ccad1a4ca2225417d6dd9e0ae7?r=use1';
+/* NOTE: the /forms/embed/ path — not /forms/ — is the embeddable one.
+   Monday serves the plain /forms/ URL with a Content-Security-Policy
+   `frame-ancestors` list limited to monday.com and a few partners, so any
+   third-party site framing it gets a blank box ("refused to connect").
+   The /forms/embed/ variant ships without that restriction. Keep the
+   `?r=use1` region parameter — dropping it breaks the form. */
+const HE_WORKFORMS_URL = 'https://forms.monday.com/forms/embed/824e89ccad1a4ca2225417d6dd9e0ae7?r=use1';
 
 function Conversation({ locale, onSubmit, onBack, prefillPseudo }) {
   if (locale === 'he') {
