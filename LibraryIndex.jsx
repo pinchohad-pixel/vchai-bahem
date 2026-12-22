@@ -26,6 +26,11 @@ const ICONS_BY_KEY = {
       <path d="M7 17h6M10 14v3" />
     </svg>
   ),
+  'link': (
+    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
+      <path d="M8.5 5H5v10h10v-3.5M11.5 4.5h4v4M15.5 4.5 9 11" />
+    </svg>
+  ),
   'source-page': (
     <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
       <path d="M4 5.5C4 5 4.5 4 6 4h4v12H6c-1 0-2 .3-2 1V5.5z" />
@@ -39,6 +44,7 @@ const ICONS_BY_KEY = {
 const VH_LIB_MEDIA_TINT = {
   'text': '',
   'slides': '',
+  'link': '',
   'source-page': ' vh-tag--sage',
   'audio': ' vh-tag--lavender',
   'video': ' vh-tag--sky',

@@ -253,6 +253,31 @@ function Article({ locale, article, onBack }) {
           </div>
         )}
 
+        {/* An item that summarises a text published elsewhere: the link to the source.
+            rel="noreferrer" keeps the other site from learning which page the reader came from. */}
+        {article.sourceUrl && (
+          <aside className="vh-article__source" lang={locale} dir={uiDir}>
+            <p className="vh-article__source-line">
+              {t(locale, 'article.sourceLead')}{' '}
+              <a
+                className="vh-article__source-link"
+                href={article.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                lang={article.sourceLang || undefined}
+              >
+                <bdi>{article.sourceName || article.sourceUrl}</bdi>
+              </a>
+              {article.sourceLang && langLabels[article.sourceLang] && (
+                <span className="vh-article__source-lang" lang={article.sourceLang}>
+                  {' · '}{langLabels[article.sourceLang]}
+                </span>
+              )}
+            </p>
+            <p className="vh-article__source-note">{t(locale, 'article.sourceNote')}</p>
+          </aside>
+        )}
+
         <hr className="vh-rule vh-article__endrule" />
         <div className="vh-article__end">
           <button type="button" className="vh-btn vh-btn--secondary vh-article__endback" onClick={onBack}>

@@ -87,6 +87,7 @@ window.I18N.en = {
       'audio': 'Audio',
       'video': 'Video',
       'source-page': 'Source page',
+      'link': "Link",
       'slides': 'Slides',
     },
     langLabels: {
@@ -100,6 +101,7 @@ window.I18N.en = {
       rabbi: 'Response: rabbi on the team',
       therapist: 'Response: licensed therapist on the team',
       team: 'Response: the team',
+      external: "Summary by the team, with a link to the source",
       guest: 'Response: visiting rabbi',
       voice: 'Response: personal testimony, published with permission',
       author: 'By the author',
@@ -110,6 +112,8 @@ window.I18N.en = {
     back: 'Back to library',
     publishedMeta: 'Published by the team',
     placeholder: 'This article is in preparation. The full piece will be published in the future, with the author\'s permission.',
+    sourceLead: "Go to the source:",
+    sourceNote: "This link leads to another website, which is not ours. The privacy rules of this site do not apply there, and it may carry advertising and comments.",
     footnotesHeading: 'Footnotes',
     source_sheet_homosexuality: {
       paras: [
@@ -682,6 +686,86 @@ window.I18N.en = {
         "“And it was the Sages who instituted a ketubah for a woman, so that it should not be a light thing in his eyes to send her away.”",
         "## Ramban on Leviticus 19:2",
         "“You shall be holy” – “Be separate [perushim] from the arayot [forbidden sexual relations] and from transgression, for wherever you find a fence against ervah [sexual immorality], you find holiness” – the wording of Rashi (Rashi on Leviticus 19:2). But in Torat Kohanim (Parashah 1, 2) I saw, without qualification: Be separate. And so they taught there (Shemini, chapter 12, 3): “And you shall sanctify yourselves and be holy, for I am holy” – just as I am holy, so shall you be holy; just as I am separate, so shall you be separate. And in my opinion this separateness is not to separate from the arayot, as the words of the Rav; rather, the separateness is the one mentioned everywhere in the Talmud, whose practitioners are called perushim. And the matter is: the Torah warned against the arayot and the forbidden foods, and permitted intercourse, a man with his wife, and the eating of meat and wine. If so, a man of appetite will find room to be steeped in lewdness with his wife or his many wives, and to be among those who guzzle wine and gorge themselves on meat, and he will speak as he wishes all manner of obscenities – since this prohibition was not mentioned in the Torah – and behold, he will be a degenerate [naval] with the permission of the Torah. Therefore Scripture came, after it specified the prohibitions that it forbade entirely, and commanded in a general statement that we be separate from superfluities: ... The main point of the verse in such a matter is to warn that we be clean and pure and separate from the multitude of people, who soil themselves with superfluities and with ugly things. .... And the reason for the verse, which said “for I, the Lord your God, am holy” – is to say that we will merit to cleave to Him by our being holy."
+      ]
+    },
+    link_kesher_families: {
+      "paras": [
+        "Kesher Families is an American organization that accompanies Orthodox parents whose son or daughter has told them about their orientation. It was founded in 2022 by Rabbi Menachem Penner, formerly dean of the Rabbi Isaac Elchanan Theological Seminary (RIETS) at Yeshiva University, and his wife, Rebbetzin Adeena Penner. The article we link to appeared on eJewishPhilanthropy in February 2026.",
+        "The couple relate that their son Gedalia told them about his orientation when he was fifteen. For five years they kept it to themselves and sent him to conversion therapy. Today they regard that therapy as unproductive and potentially harmful, and as years in which they could have grown closer to their son. In Rebbetzin Penner’s words: “Kesher Families neither refers families to reparative therapy nor encourages rabbis to do so.”",
+        "The organization offers individual sessions, in person or virtual, in English, Hebrew and Yiddish, as well as groups, community programs and a yearly Shabbaton for parents. The individual sessions and the groups are free, so that cost will not be one more reason to put off the call. Among the rabbis who work there are Rabbi Chaim Rapoport and Rabbi Yakov Horowitz, the founder of a yeshiva in Monsey.",
+        "Rabbi Horowitz suggests what parents can say in the first moment: that they are glad the child felt comfortable telling them, that they love him and always will, and that the rest they will work out together. Rabbi Penner adds that keeping up the relationship with one’s child is not merely permitted: “it’s a mitzvah.”",
+        "The article also mentions that Gedalia is married today and serves as a cantor in a Conservative synagogue. It gives no contact details for the organization."
+      ]
+    },
+    link_sherlo_two_sons: {
+      "paras": [
+        "The question was sent to the “Ask the Rabbi” section of the Israeli site Kipa, and the answer was published in Kislev 5781 (November 2020). The writer is a mother of four; she and her husband became observant shortly after they married. She has discovered that her eldest son and her youngest son are attracted to men, and they are about to tell their father. She fears that her husband will take it as a catastrophe and that the family will break apart, and she asks the rabbi for guidance.",
+        "Rabbi Cherlow opens with encouragement, and then turns the parents towards themselves. The way their sons see themselves, he writes, is probably not theirs to change; but they can do a great deal about themselves: understand that this is a reality, and that it does not depend on any choice of theirs.",
+        "He acknowledges how hard it is to see dreams, personal and religious, that will not come true, and asks them not to let this lead to a breaking apart. All four children, he reminds them, are good children, and this fact does not tear the two sons away from their parents. They should remember, he writes, that this is not news of a death but a family challenge to be faced, and to grow from.",
+        "The answer is short, and does not deal with the halakhic questions. It ends with a promise to stand by them over time."
+      ]
+    },
+    link_nadav_letter: {
+      "paras": [
+        "The letter appeared on the Israeli site Kipa in Cheshvan 5774 (October 2013), taken from the blog of the site Kamoha. The writer, under the assumed name Nadav, addresses not his own parents but other parents, whose son has just told them that he is attracted to men.",
+        "He describes the fear in which the son lives, and above all the fear of his parents, because, he writes, they are the most important thing he has in life. He then lists the questions now racing through their minds, about the neighbours, about halakha, about marriage and children, about what they did wrong, and stops them: none of this matters now.",
+        "What does matter: give your son a hug, tell him that you have always loved him and always will, sit down and talk. Do not sweep it under the carpet, do not shout, do not raise a hand.",
+        "The letter is short, and does not deal with halakha. It is signed as from a son who loves his parents, in the past, today and for ever."
+      ]
+    },
+    link_ovadia_parents: {
+      "paras": [
+        "The article appeared in March 2017 on the blog of Eshel, an organization that addresses LGBTQ Orthodox Jews and their parents. In it Rabbi Haim Ovadia answers a question which, he says, he is often asked by observant parents: “my son came out, what do I do?”",
+        "He tells of a mother whose son, in his twenties, was exposed to her by his younger brothers. She was concerned about the family’s reputation and about the marriage prospects of her other children, and was considering asking him to leave the house.",
+        "His answer to her, and to other parents: “the first thing to do is not to think about me but about him.” Instead of asking why he is doing this to me and where I have gone wrong, ask what it means for him. He writes that “sexual orientation is not a choice”, and that common sense is enough to see it: why would a person choose to be singled out and rejected in his own community?",
+        "He ends with the golden rule, “love the other as you love yourself”, which in his view applies to parents and children more than to any other case, “because your child is simultaneously you and the other.”"
+      ]
+    },
+    link_wecker: {
+      "paras": [
+        "Tzafrira Wecker lives in the community of Moreshet in northern Israel, teaches music education, and is a mother of six. Her three youngest sons told her and her husband Aharon, one after another, that they are attracted to men. The interview with her, by Shmuel Munitz, appeared in English on ynetnews.",
+        "She describes the first moment as “the worst news a mother could possibly receive”, and the secret she carried afterwards: when a child comes out of the closet, she says, the parents go into it. Alongside the fear, she stresses that there was never a moment in which her love for her son was in question.",
+        "For a year the parents went to counselling with a therapist who explained that the attraction develops because the mother is dominant and the father passive, and told them how to change the relationships at home. Nothing changed. Today she warns against conversion therapy, and tells of young men who were told there was a ninety per cent chance they would change, and, when nothing changed, were told: “You don’t want it badly enough.” Of the rabbis who referred young people to such treatment she says that, for most of them, she believes “it comes from ignorance.”",
+        "Today she leads two groups for religious parents, in Modi’in and Kiryat Bialik, through a partnership between the organizations Tehila and Havruta. Her message to parents: “there’s absolutely no reason for you to go through this alone.”",
+        "The interview also tells of the weddings of two of the sons to their partners, and of a grandchild born to one of them."
+      ]
+    },
+    link_alex_parents: {
+      "paras": [
+        "The interview appeared in 2012 on Enlace Judío, a Jewish site in Mexico. The speakers are Selma and Pepe Aronovich, parents of three, whose son Alex told them about his orientation when he was sixteen. The site gives an extract of the interview, not all of it.",
+        "Alex left his parents hints, and in the end left on his bed a magazine whose cover explained how to tell one’s parents. Selma relates that the two of them sat down and cried a great deal, and asked one another what they had done wrong. She describes a mourning for expectations: a parent imagines a wedding and grandchildren, and suddenly faces a different reality.",
+        "One thing, she says, was clear to both of them from the first moment: that they had to embrace their child and assure him that he was loved unconditionally. The question whether there is a “cure” they now recall with a laugh. Since then they have been accompanying other parents, and they recommend support groups for parents."
+      ]
+    },
+    link_penner_18forty: {
+      "paras": [
+        "The conversation appeared on the American 18Forty Podcast, in a series on the gaps between parents and children, and is hosted by David Bashevkin. The participants are Rabbi Menachem Penner, at the time dean of RIETS, the rabbinical seminary of Yeshiva University, and his son Gedalia, a musician training as a cantor. The page also carries a full transcript.",
+        "When Gedalia realized as a young teenager that he is attracted to men, his parents did not know what to do, and at first tried conversion therapy. The podcast page describes that therapy as “now known to be ineffective at best and harmful at worst.” Since then, it says, father and son have come to a closer place, of love and mutual respect, but the road there was long.",
+        "In the conversation they speak of what they would do differently, and offer advice to parents, to children and to rabbis. In Rabbi Penner’s words there: “it’s really not about who’s right and wrong. You’re in a difficult situation together, and the question is, how do we make the best of this?”",
+        "The page also mentions that Gedalia lives today with his husband."
+      ]
+    },
+    link_mizrachi_education: {
+      "paras": [
+        "Rabbi Avishai Mizrachi, an educator who taught in a yeshiva high school, published the column on the Israeli site Kipa in Shevat 5781 (February 2021). He tells of students who came to him in tears after having tried everything, and writes that silence on this subject costs lives: the proportion of boys and girls who seek to take their own lives is dramatically higher among them.",
+        "The column lists points for educators and parents. One of them concerns halakha: the orientation itself, he writes, is not forbidden, neither by Torah law nor by rabbinic law; there is no prohibition on a man being attracted to men, and the prohibition applies to the act alone. Boys and their teachers, he writes, often think that they are sinners by the very fact of the orientation, and this mistake must be uprooted.",
+        "He asks the educator to clear the air of the classroom of hurtful words, and to separate the public debate from the boy sitting in front of him, who did not choose his orientation and is not to blame for any worldwide process. He asks parents to be careful about what is said at home, because the child hears, and understands what awaits him if he tells. And to both: listen before hurrying to solutions, and say “thank you for telling me.”",
+        "He recommends referring students to professional emotional support, and adds a warning: first consult professionals, and make sure that the therapist is bound by professional ethics and cares for the student’s emotional well-being. The column is written from within the world of State-Religious education in Israel, and, in his words, out of loyalty to Torah and halakha."
+      ]
+    },
+    link_brander: {
+      "paras": [
+        "In July 2019 Rabbi Dr. Kenneth Brander, dean of the Ohr Torah Stone network and a former vice president of Yeshiva University, published a series of tweets against treatments that aim to change sexual orientation. The report we link to appeared on Israel National News (Arutz Sheva).",
+        "Rabbi Brander wrote: “As an Orthodox rabbi and educator fully committed to halacha and responsible for the well-being of thousands of students, I'm compelled to speak out against 'therapies' that endanger our children. Conversion therapy does not work.” He added that such therapy “peddles false promises” and is associated with higher levels of depression and suicide: “This is a real issue of pikuach nefesh.” He called for educating in ways that ensure all children have a safe and welcoming place in the community.",
+        "The tweets followed a television interview in which the education minister at the time, Rabbi Rafi Peretz, said that in his view orientation can be changed. The report quotes his words as well."
+      ]
+    },
+    link_wives_kipa: {
+      "paras": [
+        "The article appeared on the Israeli site Kipa in Cheshvan 5780 (November 2019), from its women’s magazine, and was written by Renana Mor. At its centre are two religious women, under assumed names, who married through a shidduch men who were attracted to men, and did not know. One found out after twenty-one years of marriage; the other was told by her husband three weeks after the wedding.",
+        "Both describe years of distance, of blaming themselves and of loneliness, with no one to confide in. One also tells of the way she was treated in the rabbinical court, and the other of violence at home and of being cut off from her children after the divorce. It is hard reading.",
+        "Two professionals speak alongside them. Dr. Eyal Zak, a clinical social worker, stresses that marriage to a woman is not a suitable solution for most gay men, and warns against referrals to conversion therapy and against the promise that the orientation will pass with marriage. Meitalia Arusi, a certified sex counsellor, reports that most of the husbands consulted rabbis before the wedding and were encouraged to marry and to conceal, and she asks rabbis not to take upon themselves a responsibility that is not theirs to take.",
+        "The article ends by stating that the responsibility lies, in the end, with the young man himself, and that it is his duty not to use marriage to a woman as a solution."
       ]
     },
   },

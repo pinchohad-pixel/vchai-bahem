@@ -86,6 +86,7 @@ window.I18N.es = {
       'audio': 'Audio',
       'video': 'Video',
       'source-page': 'Hoja de fuentes',
+      'link': "Enlace",
       'slides': 'Diapositivas',
     },
     langLabels: {
@@ -99,6 +100,7 @@ window.I18N.es = {
       rabbi: 'Respuesta: rabino del equipo',
       therapist: 'Respuesta: terapeuta licenciado del equipo',
       team: 'Respuesta: el equipo',
+      external: "Reseña del equipo, con enlace a la fuente",
       guest: 'Respuesta: rabino invitado',
       voice: 'Respuesta: testimonio personal, publicado con autorización',
       author: 'Por el autor',
@@ -109,6 +111,8 @@ window.I18N.es = {
     back: 'Volver a la biblioteca',
     publishedMeta: 'Publicado por el equipo',
     placeholder: 'Este artículo está en preparación. El texto completo se publicará más adelante, con la autorización del autor.',
+    sourceLead: "Ir a la fuente:",
+    sourceNote: "Este enlace lleva a otro sitio, que no es nuestro. Las normas de privacidad de este sitio no rigen allí, y puede tener publicidad y comentarios.",
     footnotesHeading: 'Notas',
     source_sheet_homosexuality: {
       paras: [
@@ -681,6 +685,86 @@ window.I18N.es = {
         "«Y fueron los Sabios quienes instituyeron la ketubá para la mujer, para que no fuera cosa leve a sus ojos despedirla».",
         "## Ramban sobre Levítico 19:2",
         "«Santos seréis» – «Estad separados [perushim] de las arayot [relaciones prohibidas] y de la transgresión, porque en todo lugar donde encuentras una valla contra la ervá [inmoralidad sexual], encuentras santidad» – palabras de Rashi (Rashi sobre Levítico 19:2). Pero en Torat Kohanim (Parashá 1, 2) vi, sin especificar: estad separados. Y así enseñaron allí (Sheminí, capítulo 12, 3): «Y os santificaréis y seréis santos, porque Yo soy santo» – así como Yo soy santo, así vosotros seréis santos; así como Yo soy separado, así vosotros seréis separados. Y según mi opinión, esta separación no es separarse de las arayot, como las palabras del Rav, sino que la separación es la mencionada en todo lugar en el Talmud, cuyos practicantes son llamados perushim. Y el asunto es: la Torá advirtió sobre las arayot y los alimentos prohibidos, y permitió la relación del hombre con su mujer y el consumo de la carne y el vino. Si es así, el hombre de apetitos encontrará lugar para estar sumido en la lascivia con su mujer o sus muchas mujeres, y para estar entre los que se embriagan de vino y se hartan de carne, y hablará a su antojo todas las obscenidades – pues esta prohibición no fue mencionada en la Torá – y he aquí que será un depravado [naval] con el permiso de la Torá. Por eso vino la Escritura, después de detallar las prohibiciones que vedó por completo, y ordenó en un enunciado general que estemos separados de lo superfluo: ... Lo esencial del versículo, en algo semejante, es advertir que seamos limpios, puros y separados de la multitud de la gente, que se ensucia con lo superfluo y con las fealdades. .... Y la razón del versículo, que dijo «porque santo soy Yo, el Eterno vuestro D-s» – es decir que tendremos el mérito de apegarnos a Él al ser santos."
+      ]
+    },
+    link_kesher_families: {
+      "paras": [
+        "Kesher Families es una organización estadounidense que acompaña a padres ortodoxos cuyo hijo o hija les ha hablado de su orientación. La fundaron en 2022 el rabino Menachem Penner, antiguo decano del seminario rabínico Rabbi Isaac Elchanan (RIETS) de la Yeshiva University, y su esposa, la rabanit Adeena Penner. El artículo al que remitimos se publicó en eJewishPhilanthropy en febrero de 2026.",
+        "El matrimonio cuenta que su hijo Gedalia les habló de su orientación a los quince años. Durante cinco años lo guardaron para sí y lo enviaron a terapia de conversión. Hoy ven esa terapia como algo que no sirvió y que puede hacer daño, y como años en los que habrían podido acercarse a su hijo. La organización, dice la rabanit Penner, no deriva a las familias a ese tipo de terapia ni anima a los rabinos a hacerlo.",
+        "La organización ofrece encuentros individuales, presenciales o a distancia, en inglés, hebreo e ídish, además de grupos, programas para comunidades y un shabat anual para padres. Los encuentros individuales y los grupos son gratuitos, para que el costo no sea un motivo más para aplazar la llamada. Entre los rabinos que trabajan allí están el rabino Chaim Rapoport y el rabino Yakov Horowitz, fundador de una yeshivá en Monsey.",
+        "El rabino Horowitz propone a los padres qué decir en el primer momento: que se alegran de que el hijo se haya sentido cómodo para contárselo, que lo quieren y siempre lo querrán, y que lo demás lo irán resolviendo juntos. El rabino Penner añade que mantener el vínculo con el hijo no es solo algo permitido: es una mitzvá.",
+        "El artículo menciona también que Gedalia hoy está casado y es jazán en una sinagoga conservadora. No da datos de contacto de la organización."
+      ]
+    },
+    link_sherlo_two_sons: {
+      "paras": [
+        "La pregunta se envió a la sección «Pregunta al rabino» del sitio israelí Kipa, y la respuesta se publicó en kislev de 5781 (noviembre de 2020). Quien escribe es madre de cuatro hijos; ella y su marido volvieron a la observancia religiosa poco después de casarse. Ha descubierto que su hijo mayor y su hijo menor se sienten atraídos por los hombres, y que están a punto de contárselo a su padre. Teme que su marido lo reciba como una catástrofe y que la familia se rompa, y pide al rabino que la oriente.",
+        "El rabino Cherlow empieza dando ánimo, y luego vuelve a los padres hacia sí mismos. La manera en que sus hijos se ven, escribe, probablemente no está en sus manos cambiarla; pero sí pueden hacer mucho consigo mismos: entender que es una realidad, y que no depende de una elección suya.",
+        "Reconoce lo difícil que es ver sueños, personales y religiosos, que no se cumplirán, y pide que eso no lleve a la ruptura. Los cuatro hijos, recuerda, son buenos hijos, y este hecho no arranca a esos dos de sus padres. Hay que recordar, escribe, que no es la noticia de una muerte, sino un desafío familiar que hay que afrontar y del que se puede crecer.",
+        "La respuesta es breve y no entra en las cuestiones de halajá. Termina con la promesa de estar a su lado a lo largo del tiempo."
+      ]
+    },
+    link_nadav_letter: {
+      "paras": [
+        "La carta se publicó en el sitio israelí Kipa en jeshván de 5774 (octubre de 2013); procede del blog del sitio Kamoha. El autor, con el nombre ficticio de Nadav, no se dirige a sus propios padres sino a otros padres, cuyo hijo acaba de decirles que se siente atraído por los hombres.",
+        "Describe el miedo en que vive el hijo, y sobre todo el miedo a sus padres, porque, escribe, ellos son lo más importante que tiene en la vida. Enumera después las preguntas que ahora les dan vueltas en la cabeza, sobre los vecinos, sobre la halajá, sobre la boda y los hijos, sobre lo que hicieron mal, y las detiene: nada de eso importa ahora.",
+        "Lo que importa: den a su hijo un abrazo, díganle que siempre lo han querido y siempre lo querrán, siéntense y hablen. No barrerlo bajo la alfombra, no gritar, no levantar la mano.",
+        "La carta es breve y no trata de halajá. Está firmada como por un hijo que quiere a sus padres, ayer, hoy y siempre."
+      ]
+    },
+    link_ovadia_parents: {
+      "paras": [
+        "El artículo se publicó en marzo de 2017 en el blog de Eshel, una organización que se dirige a judíos ortodoxos LGBT y a sus padres. El rabino Haim Ovadia responde allí a una pregunta que, según dice, le hacen a menudo padres observantes: mi hijo me lo ha contado, ¿qué hago?",
+        "Cuenta el caso de una madre cuyo hijo, de veintitantos años, fue descubierto ante ella por sus hermanos menores. Le preocupaban la reputación de la familia y las posibilidades de matrimonio de sus otros hijos, y pensaba pedirle que se fuera de casa.",
+        "Su respuesta, a ella y a otros padres: pensar primero en él y no en uno mismo. En lugar de preguntar por qué me hace esto y en qué me equivoqué, preguntar qué significa esto para él. La orientación, escribe, no es una elección, y basta el sentido común para entenderlo: ¿por qué elegiría alguien ser señalado y rechazado en su propia comunidad?",
+        "Termina con la regla de oro, amar al otro como a uno mismo, que a su juicio se aplica a la relación entre padres e hijos más que a ningún otro caso, porque el hijo es a la vez uno mismo y el otro."
+      ]
+    },
+    link_wecker: {
+      "paras": [
+        "Tzafrira Wecker vive en Moreshet, en el norte de Israel, enseña educación musical y es madre de seis hijos. Sus tres hijos varones menores les dijeron a ella y a su marido Aharon, uno tras otro, que se sienten atraídos por los hombres. La entrevista, de Shmuel Munitz, se publicó en inglés en ynetnews.",
+        "Describe el primer momento como la peor noticia que una madre puede recibir, y el secreto que cargó después: cuando un hijo sale del armario, dice, los padres entran en él. Junto al miedo, subraya que no hubo un solo instante en que su amor por su hijo estuviera en duda.",
+        "Durante un año los padres acudieron a un terapeuta que les explicó que la atracción nace de una madre dominante y un padre pasivo, y les indicó cómo cambiar las relaciones en casa. Nada cambió. Hoy advierte contra las terapias de conversión, y habla de jóvenes a quienes se les dijo que tenían un noventa por ciento de probabilidades de cambiar y, cuando nada cambió, que no lo deseaban lo suficiente. De los rabinos que derivaron a jóvenes a esos tratamientos dice que, a su juicio, la mayoría lo hizo por ignorancia.",
+        "Hoy coordina dos grupos para padres religiosos, en Modiín y en Kiryat Bialik, en colaboración entre las organizaciones Tehila y Havruta. Lo que quiere decir a los padres: no hay ninguna razón para pasar por esto solos.",
+        "La entrevista habla también de las bodas de dos de los hijos con sus parejas y del nacimiento de un nieto en casa de uno de ellos."
+      ]
+    },
+    link_alex_parents: {
+      "paras": [
+        "La entrevista se publicó en 2012 en Enlace Judío, un sitio judío de México. Hablan Selma y Pepe Aronovich, padres de tres hijos, cuyo hijo Alex les habló de su orientación a los dieciséis años. El sitio ofrece un extracto de la entrevista, no la entrevista completa.",
+        "Alex les fue dejando pistas a sus padres, y al final dejó sobre su cama una revista cuya portada explicaba cómo decírselo a los padres. Selma cuenta que los dos se sentaron, lloraron muchísimo y se preguntaron el uno al otro qué habían hecho mal. Habla de un duelo de las expectativas: uno imagina una boda y nietos, y de pronto se enfrenta a una realidad distinta.",
+        "Una cosa, dice, la tenían clara los dos desde el principio: «que había que abrazar a este niño y asegurarlo de que tenía un amor incondicional». La pregunta de si aquello «tiene cura» la recuerdan hoy entre risas. Desde entonces acompañan a otros padres, y recomiendan los grupos de apoyo para padres."
+      ]
+    },
+    link_penner_18forty: {
+      "paras": [
+        "La conversación se publicó en el podcast estadounidense 18Forty, en una serie sobre las distancias entre padres e hijos, y la conduce David Bashevkin. Participan el rabino Menachem Penner, entonces decano de RIETS, el seminario rabínico de la Yeshiva University, y su hijo Gedalia, músico que se forma como jazán. La página incluye también la transcripción completa.",
+        "Cuando Gedalia comprendió, siendo un adolescente, que se siente atraído por los hombres, sus padres no supieron qué hacer, y al principio probaron una terapia de conversión. La página del podcast describe esa terapia como algo de lo que hoy se sabe que, en el mejor de los casos, no sirve y, en el peor, hace daño. Desde entonces, se lee allí, padre e hijo han llegado a un lugar más cercano, de amor y respeto mutuo, pero el camino fue largo.",
+        "En la conversación hablan de lo que harían de otro modo, y aconsejan a padres, a hijos y a rabinos. El rabino Penner dice allí que la cuestión no es quién tiene razón y quién no: se está juntos en una situación difícil, y la pregunta es cómo sacar de ella lo mejor.",
+        "La página menciona también que Gedalia vive hoy con su marido."
+      ]
+    },
+    link_mizrachi_education: {
+      "paras": [
+        "El rabino Avishai Mizrachi, educador que enseñó en una yeshivá secundaria, publicó la columna en el sitio israelí Kipa en shevat de 5781 (febrero de 2021). Habla de alumnos que acudieron a él llorando después de haberlo intentado todo, y escribe que el silencio sobre este tema cuesta vidas: la proporción de chicos y chicas que buscan quitarse la vida es, entre ellos, dramáticamente más alta.",
+        "La columna enumera puntos para educadores y padres. Uno de ellos toca la halajá: la atracción en sí, escribe, no está prohibida, ni por la Torá ni por los Sabios; no hay prohibición de que un hombre se sienta atraído por los hombres, y la prohibición recae solo sobre el acto. Los chicos y sus educadores, escribe, piensan a menudo que son pecadores por el solo hecho de esa atracción, y ese error hay que arrancarlo de raíz.",
+        "Al educador le pide limpiar el aire del aula de palabras que hieren, y separar el debate público del chico que tiene sentado delante, que no eligió su orientación y no tiene la culpa de ningún proceso mundial. A los padres les pide cuidar lo que se dice en casa, porque el hijo oye, y entiende lo que le espera si habla. Y a unos y otros: escuchar antes de correr a las soluciones, y decir «gracias por contármelo».",
+        "Recomienda derivar al alumno a un acompañamiento emocional profesional, y añade una advertencia: consultar antes con profesionales, y asegurarse de que el terapeuta está sujeto a las normas de ética y cuida el bienestar del alumno. La columna está escrita desde dentro de la educación pública religiosa de Israel y, en sus palabras, desde la fidelidad a la Torá y a la halajá."
+      ]
+    },
+    link_brander: {
+      "paras": [
+        "En julio de 2019 el rabino Dr. Kenneth Brander, decano de la red de instituciones Ohr Torah Stone y antiguo vicepresidente de la Yeshiva University, publicó una serie de tuits contra los tratamientos que buscan cambiar la orientación sexual. La noticia a la que remitimos se publicó en inglés en Israel National News (Arutz Sheva).",
+        "El rabino Brander escribió que habla como rabino ortodoxo y como educador comprometido con la halajá y responsable del bienestar de miles de alumnos, y que la terapia de conversión no funciona. Según él, esos tratamientos venden falsas promesas y se asocian con niveles más altos de depresión y de suicidio; se trata, por tanto, de una verdadera cuestión de pikúaj néfesh, de salvar una vida. Llamó a educar de modo que todos los hijos tengan un lugar seguro y acogedor en la comunidad.",
+        "Los tuits siguieron a una entrevista televisiva en la que el entonces ministro de Educación, el rabino Rafi Peretz, dijo que a su juicio la orientación puede cambiarse. La noticia recoge también sus palabras."
+      ]
+    },
+    link_wives_kipa: {
+      "paras": [
+        "El reportaje se publicó en el sitio israelí Kipa en jeshván de 5780 (noviembre de 2019), dentro de su revista femenina, y lo firma Renana Mor. En el centro hay dos mujeres religiosas, con nombres ficticios, que se casaron por shiduj con hombres que se sentían atraídos por los hombres, sin saberlo. Una lo descubrió tras veintiún años de matrimonio; a la otra se lo dijo el marido tres semanas después de la boda.",
+        "Las dos describen años de distancia, de culparse a sí mismas y de soledad, sin nadie a quien contárselo. Una relata también el trato que recibió en el tribunal rabínico, y la otra la violencia en casa y la ruptura con sus hijos después del divorcio. Es una lectura dura.",
+        "Junto a ellas hablan dos profesionales. El Dr. Eyal Zak, trabajador social clínico, subraya que el matrimonio con una mujer no es una solución adecuada para la mayoría de los hombres homosexuales, y advierte contra la derivación a terapias de conversión y contra la promesa de que la atracción pasará con el matrimonio. Meitalia Arusi, consejera sexual titulada, cuenta que la mayoría de los maridos consultaron antes de la boda a rabinos que los animaron a casarse y a callar, y pide a los rabinos que no asuman una responsabilidad que no les corresponde.",
+        "El reportaje termina afirmando que la responsabilidad es, al final, del propio joven, y que tiene el deber de no usar el matrimonio con una mujer como solución."
       ]
     },
   },

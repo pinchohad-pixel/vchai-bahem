@@ -1286,6 +1286,20 @@ a:hover > .vh-arrow, button:hover > .vh-arrow, .vh-btn:hover .vh-arrow { transfo
   font-size: var(--fs-sm); line-height: 1.65; color: var(--ink-3);
 }
 
+/* Link to the source of an item that summarises a text published elsewhere */
+.vh-article__source {
+  max-width: var(--measure);
+  margin-block-start: var(--s-6);
+  padding: 1rem 1.125rem;
+  background: var(--sand-soft);
+  border-radius: var(--r-md);
+}
+.vh-article__source-line { margin: 0; font-weight: 500; line-height: 1.6; color: var(--ink); }
+.vh-article__source-link { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+.vh-article__source-link:hover { text-decoration-thickness: 2px; }
+.vh-article__source-lang { color: var(--ink-2); font-weight: 400; }
+.vh-article__source-note { margin: .5rem 0 0; font-size: var(--fs-sm); line-height: 1.6; color: var(--ink-2); }
+
 /* ── End of article ── */
 .vh-article__endrule { margin-block: var(--s-7) var(--s-5); }
 .vh-article__end { display: flex; }

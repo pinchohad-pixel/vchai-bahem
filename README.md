@@ -36,6 +36,11 @@ access is via direct link only.
 
 - Articles: `articles.js` (per-locale arrays; `bodyKey` points into the
   locale dictionary's `article` scope)
+- Link items (`mediaKey: 'link'`, `attrKey: 'external'`): the body is a short
+  summary written by the team of a text published elsewhere; `sourceUrl`,
+  `sourceName` and `sourceLang` give the link shown under the body. The link
+  opens in a new tab with `rel="noopener noreferrer"`. The full text of the
+  source is not copied into the site without its author's permission.
 - UI copy: `i18n-<locale>.js`
 - Sensitive-content rule: any change to identity-related wording requires
   explicit approval from the project owner before commit.

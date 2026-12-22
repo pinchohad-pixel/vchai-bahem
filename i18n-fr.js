@@ -86,6 +86,7 @@ window.I18N.fr = {
       'audio': 'Audio',
       'video': 'Vidéo',
       'source-page': 'Feuillet de sources',
+      'link': "Lien",
       'slides': 'Diaporama',
     },
     langLabels: {
@@ -99,6 +100,7 @@ window.I18N.fr = {
       rabbi: 'Réponse : rabbin de l’équipe',
       therapist: 'Réponse : thérapeute agréé de l’équipe',
       team: 'Réponse : l’équipe',
+      external: "Présentation par l’équipe, avec un lien vers la source",
       guest: 'Réponse : rabbin invité',
       voice: 'Réponse : témoignage personnel, publié avec accord',
       author: 'Par l’auteur',
@@ -109,6 +111,8 @@ window.I18N.fr = {
     back: 'Retour à la bibliothèque',
     publishedMeta: 'Publié par l’équipe',
     placeholder: 'Cet article est en préparation. Le texte intégral sera publié plus tard, avec l’accord de l’auteur.',
+    sourceLead: "Vers la source :",
+    sourceNote: "Ce lien mène à un autre site, qui n’est pas le nôtre. Les règles de confidentialité de ce site ne s’y appliquent pas, et il peut comporter de la publicité et des commentaires.",
     footnotesHeading: 'Notes',
     source_sheet_homosexuality: {
       paras: [
@@ -681,6 +685,86 @@ window.I18N.fr = {
         "« Et ce sont les Sages qui ont institué une ketouba pour la femme, afin qu’il ne soit pas chose légère à ses yeux de la renvoyer ».",
         "## Ramban sur Lévitique 19, 2",
         "« Vous serez saints » – « Soyez séparés [perouchim] des arayot [relations interdites] et de la transgression, car partout où tu trouves une barrière contre la erva [immoralité sexuelle], tu trouves la sainteté » – ce sont les mots de Rachi (Rachi sur Lévitique 19, 2). Mais dans Torat Kohanim (Paracha 1, 2), j’ai vu, sans précision : soyez séparés. Et ainsi ont-ils enseigné là-bas (Chemini, chapitre 12, 3) : « Et vous vous sanctifierez et vous serez saints, car Je suis saint » – de même que Je suis saint, ainsi vous serez saints ; de même que Je suis séparé, ainsi vous serez séparés. Et à mon avis, cette séparation n’est pas de se séparer des arayot, selon les paroles du Rav ; mais la séparation est celle qui est mentionnée partout dans le Talmud, et dont les tenants sont appelés perouchim. Et la chose est la suivante : la Torah a mis en garde contre les arayot et les aliments interdits, et a permis la relation d’un homme avec sa femme, et la consommation de la viande et du vin. S’il en est ainsi, l’homme de désir trouvera le moyen d’être plongé dans la luxure avec sa femme ou ses nombreuses femmes, et d’être parmi ceux qui s’enivrent de vin et se gavent de viande, et il dira à sa guise toutes les obscénités – puisque cet interdit n’a pas été mentionné dans la Torah – et voici qu’il sera un dépravé [naval] avec la permission de la Torah. C’est pourquoi l’Écriture est venue, après avoir détaillé les interdits qu’elle a prohibés entièrement, et a ordonné, en une parole générale, que nous soyons séparés du superflu : ... L’essentiel du verset, en pareille chose, est d’avertir que nous soyons propres, purs et séparés de la foule des gens, qui se souillent par le superflu et par les laideurs. .... Et la raison du verset, qui a dit « car Je suis saint, l’Éternel votre D.ieu » – est de dire que nous aurons le mérite de nous attacher à Lui en étant saints."
+      ]
+    },
+    link_kesher_families: {
+      "paras": [
+        "Kesher Families est une organisation américaine qui accompagne les parents orthodoxes dont le fils ou la fille leur a parlé de son orientation. Elle a été fondée en 2022 par le rabbin Menachem Penner, ancien doyen du séminaire rabbinique Rabbi Isaac Elchanan (RIETS) de la Yeshiva University, et par son épouse, la rabbanit Adeena Penner. L’article auquel nous renvoyons a paru sur le site eJewishPhilanthropy en février 2026.",
+        "Le couple raconte que leur fils Gedalia leur a parlé de son orientation à quinze ans. Pendant cinq ans, ils ont gardé la chose pour eux et l’ont envoyé en thérapie de conversion. Ils voient aujourd’hui dans cette thérapie une démarche inutile et potentiellement nuisible, et des années pendant lesquelles ils auraient pu se rapprocher de leur fils. L’organisation, dit la rabbanit Penner, n’oriente pas les familles vers une telle thérapie et n’encourage pas les rabbins à le faire.",
+        "L’organisation propose des entretiens individuels, en personne ou à distance, en anglais, en hébreu et en yiddish, ainsi que des groupes, des programmes pour les communautés et un chabbat annuel pour les parents. Les entretiens individuels et les groupes sont gratuits, afin que le prix ne devienne pas une raison de plus de remettre l’appel à plus tard. Parmi les rabbins qui y travaillent figurent le rabbin Chaim Rapoport et le rabbin Yakov Horowitz, fondateur d’une yechiva à Monsey.",
+        "Le rabbin Horowitz propose aux parents ce qu’ils peuvent dire dans le premier instant : qu’ils sont heureux que l’enfant se soit senti assez à l’aise pour leur parler, qu’ils l’aiment et l’aimeront toujours, et que le reste, ils le chercheront ensemble. Le rabbin Penner ajoute que maintenir le lien avec son enfant n’est pas seulement permis : c’est une mitsva.",
+        "L’article mentionne aussi que Gedalia est aujourd’hui marié et qu’il est chantre dans une synagogue conservative. Il ne donne pas les coordonnées de l’organisation."
+      ]
+    },
+    link_sherlo_two_sons: {
+      "paras": [
+        "La question a été adressée à la rubrique « Demandez au rabbin » du site israélien Kipa, et la réponse a été publiée en kislev 5781 (novembre 2020). L’auteure est mère de quatre enfants ; son mari et elle sont revenus à la pratique religieuse peu après leur mariage. Elle a découvert que son fils aîné et son plus jeune fils sont attirés par les hommes, et qu’ils s’apprêtent à le dire à leur père. Elle craint que son mari ne reçoive la nouvelle comme une catastrophe et que la famille ne se brise, et elle demande au rabbin de la guider.",
+        "Le rabbin Cherlow commence par encourager, puis tourne les parents vers eux-mêmes. La manière dont leurs fils se voient, écrit-il, ils n’ont sans doute pas le pouvoir de la changer ; mais ils peuvent beaucoup sur eux-mêmes : comprendre que c’est une réalité, et qu’elle ne dépend pas de leur choix.",
+        "Il reconnaît combien il est dur de voir des rêves, personnels et religieux, qui ne se réaliseront pas, et demande que cela ne conduise pas à la rupture. Les quatre enfants, rappelle-t-il, sont de bons enfants, et ce fait n’arrache pas ces deux fils à leurs parents. Il faut se souvenir, écrit-il, que ce n’est pas l’annonce d’une mort, mais une épreuve familiale à affronter, et dont on peut sortir grandi.",
+        "La réponse est brève et n’aborde pas les questions de halakha. Elle s’achève sur la promesse de rester à leurs côtés dans la durée."
+      ]
+    },
+    link_nadav_letter: {
+      "paras": [
+        "La lettre a paru sur le site israélien Kipa en hechvan 5774 (octobre 2013) ; elle provient du blog du site Kamoha. L’auteur, sous le nom d’emprunt de Nadav, ne s’adresse pas à ses propres parents mais à d’autres parents, dont le fils vient de leur dire qu’il est attiré par les hommes.",
+        "Il décrit la peur dans laquelle vit le fils, et surtout la peur de ses parents, parce que, écrit-il, ils sont ce qu’il a de plus important dans la vie. Il énumère ensuite les questions qui se bousculent à présent dans leur tête, sur les voisins, sur la halakha, sur le mariage et les enfants, sur ce qu’ils ont mal fait, et il les arrête : rien de tout cela n’importe maintenant.",
+        "Ce qui importe : serrez votre fils dans vos bras, dites-lui que vous l’avez toujours aimé et que vous l’aimerez toujours, asseyez-vous et parlez. Ne pas balayer la chose sous le tapis, ne pas crier, ne pas lever la main.",
+        "La lettre est brève et ne traite pas de halakha. Elle est signée comme par un fils qui aime ses parents, hier, aujourd’hui et pour toujours."
+      ]
+    },
+    link_ovadia_parents: {
+      "paras": [
+        "L’article a paru en mars 2017 sur le blog d’Eshel, une organisation qui s’adresse aux juifs orthodoxes LGBT et à leurs parents. Le rabbin Haim Ovadia y répond à une question que, dit-il, lui posent souvent des parents pratiquants : mon fils m’a parlé, que dois-je faire ?",
+        "Il raconte l’histoire d’une mère dont le fils, âgé d’une vingtaine d’années, a été dévoilé par ses frères cadets. Elle s’inquiétait pour la réputation de la famille et pour les perspectives de mariage de ses autres enfants, et envisageait de lui demander de quitter la maison.",
+        "Sa réponse, à elle et aux autres parents : penser d’abord à lui et non à soi. Au lieu de demander pourquoi il me fait cela et en quoi j’ai failli, demander ce que cela signifie pour lui. L’orientation, écrit-il, n’est pas un choix, et le bon sens suffit à le comprendre : pourquoi quelqu’un choisirait-il d’être mis à l’écart et rejeté dans sa propre communauté ?",
+        "Il conclut par la règle d’or, aimer l’autre comme soi-même, qui s’applique selon lui aux relations entre parents et enfants plus qu’à tout autre cas, parce que l’enfant est à la fois soi-même et l’autre."
+      ]
+    },
+    link_wecker: {
+      "paras": [
+        "Tzafrira Wecker vit à Moreshet, dans le nord d’Israël, enseigne l’éducation musicale et est mère de six enfants. Ses trois plus jeunes fils lui ont dit, à elle et à son mari Aharon, l’un après l’autre, qu’ils sont attirés par les hommes. L’entretien, signé Shmuel Munitz, a paru en anglais sur le site ynetnews.",
+        "Elle décrit le premier instant comme la pire nouvelle qu’une mère puisse recevoir, puis le secret qu’elle a porté : quand un enfant sort du placard, dit-elle, les parents y entrent. À côté de la peur, elle souligne qu’à aucun moment son amour pour son fils n’a été en question.",
+        "Pendant un an, les parents ont consulté un thérapeute qui leur a expliqué que l’attirance vient d’une mère dominante et d’un père passif, et leur a indiqué comment modifier les relations à la maison. Rien n’a changé. Elle met aujourd’hui en garde contre les thérapies de conversion, et parle de jeunes gens à qui l’on avait dit qu’ils avaient quatre-vingt-dix pour cent de chances de changer, puis, quand rien n’avait changé, qu’ils ne le voulaient pas assez. Des rabbins qui ont orienté des jeunes vers ces traitements, elle dit qu’à son avis la plupart l’ont fait par ignorance.",
+        "Elle anime aujourd’hui deux groupes pour parents religieux, à Modiin et à Kiryat Bialik, dans le cadre d’un partenariat entre les organisations Tehila et Havruta. Ce qu’elle tient à dire aux parents : il n’y a aucune raison de traverser cela seuls.",
+        "L’entretien évoque aussi le mariage de deux des fils avec leurs compagnons, et la naissance d’un enfant chez l’un d’eux."
+      ]
+    },
+    link_alex_parents: {
+      "paras": [
+        "L’entretien a paru en 2012 sur Enlace Judío, un site juif du Mexique. Y parlent Selma et Pepe Aronovich, parents de trois enfants, dont le fils Alex leur a parlé de son orientation à seize ans. Le site donne un extrait de l’entretien, non l’entretien entier.",
+        "Alex avait laissé des indices à ses parents, et pour finir une revue posée sur son lit, dont la couverture expliquait comment le dire à ses parents. Selma raconte qu’ils se sont assis tous les deux, ont beaucoup pleuré et se sont demandé l’un à l’autre ce qu’ils avaient mal fait. Elle parle d’un deuil des attentes : un parent imagine un mariage et des petits-enfants, et se trouve soudain devant une autre réalité.",
+        "Une chose, dit-elle, était claire pour eux deux dès le premier instant : il fallait serrer cet enfant dans leurs bras et l’assurer d’un amour sans condition. La question de savoir s’il existe un « remède », ils l’évoquent aujourd’hui en riant. Depuis, ils accompagnent d’autres parents et recommandent les groupes de soutien pour parents."
+      ]
+    },
+    link_penner_18forty: {
+      "paras": [
+        "La conversation a paru dans le podcast américain 18Forty, dans une série consacrée aux écarts entre parents et enfants ; elle est menée par David Bashevkin. Y participent le rabbin Menachem Penner, alors doyen du RIETS, le séminaire rabbinique de la Yeshiva University, et son fils Gedalia, musicien qui se forme au métier de chantre. La page donne aussi la transcription complète.",
+        "Lorsque Gedalia a compris, jeune adolescent, qu’il est attiré par les hommes, ses parents n’ont pas su que faire et ont d’abord essayé une thérapie de conversion. La page du podcast décrit cette thérapie comme une démarche dont on sait aujourd’hui qu’elle est au mieux inefficace, au pire nuisible. Depuis, y lit-on, le père et le fils sont parvenus à une relation plus proche, faite d’amour et de respect mutuel, mais le chemin a été long.",
+        "Dans la conversation, ils disent ce qu’ils feraient autrement, et donnent des conseils aux parents, aux enfants et aux rabbins. Le rabbin Penner y dit que la question n’est pas de savoir qui a raison et qui a tort : on se trouve ensemble dans une situation difficile, et la question est de savoir comment en tirer le meilleur.",
+        "La page mentionne aussi que Gedalia vit aujourd’hui avec son mari."
+      ]
+    },
+    link_mizrachi_education: {
+      "paras": [
+        "Le rabbin Avishai Mizrachi, éducateur qui a enseigné dans un lycée-yechiva, a publié cette tribune sur le site israélien Kipa en chevat 5781 (février 2021). Il parle d’élèves venus le trouver en larmes après avoir tout essayé, et écrit que le silence sur ce sujet coûte des vies : la proportion de garçons et de filles qui cherchent à attenter à leurs jours est, parmi eux, dramatiquement plus élevée.",
+        "La tribune énumère des points à l’intention des éducateurs et des parents. L’un d’eux touche à la halakha : l’attirance elle-même, écrit-il, n’est pas interdite, ni par la Torah ni par les Sages ; il n’est pas interdit à un homme d’être attiré par les hommes, et l’interdit ne porte que sur l’acte. Les garçons et leurs éducateurs, écrit-il, pensent souvent qu’ils sont pécheurs du seul fait de cette attirance, et cette erreur doit être déracinée.",
+        "Il demande à l’éducateur de purifier l’air de la classe des mots qui blessent, et de séparer le débat public du garçon assis devant lui, qui n’a pas choisi son orientation et n’est coupable d’aucun processus mondial. Il demande aux parents de prendre garde à ce qui se dit à la maison, car l’enfant entend, et comprend ce qui l’attend s’il parle. Et aux uns comme aux autres : écouter avant de courir aux solutions, et dire « merci de m’en avoir parlé ».",
+        "Il recommande d’orienter l’élève vers un soutien psychologique professionnel, et ajoute une mise en garde : consulter d’abord des professionnels, et s’assurer que le thérapeute est tenu par les règles de déontologie et veille au bien-être de l’élève. La tribune est écrite de l’intérieur de l’enseignement public religieux israélien et, selon ses mots, dans la fidélité à la Torah et à la halakha."
+      ]
+    },
+    link_brander: {
+      "paras": [
+        "En juillet 2019, le rabbin Dr Kenneth Brander, doyen du réseau d’institutions Ohr Torah Stone et ancien vice-président de la Yeshiva University, a publié une série de tweets contre les traitements qui cherchent à changer l’orientation sexuelle. La dépêche à laquelle nous renvoyons a paru en anglais sur le site Israel National News (Aroutz Sheva).",
+        "Le rabbin Brander écrit qu’il s’exprime en rabbin orthodoxe et en éducateur attaché à la halakha, responsable du bien-être de milliers d’élèves, et que la thérapie de conversion ne fonctionne pas. Selon lui, ces traitements vendent de fausses promesses et sont associés à des taux plus élevés de dépression et de suicide ; il s’agit donc d’une véritable question de pikouah nefech, de sauvegarde de la vie. Il appelle à éduquer de manière que tous les enfants aient une place sûre et accueillante dans la communauté.",
+        "Ces tweets faisaient suite à un entretien télévisé dans lequel le ministre de l’Éducation de l’époque, le rabbin Rafi Peretz, avait dit qu’à son avis on peut changer d’orientation. La dépêche rapporte aussi ses propos."
+      ]
+    },
+    link_wives_kipa: {
+      "paras": [
+        "L’article a paru sur le site israélien Kipa en hechvan 5780 (novembre 2019), dans son magazine féminin, sous la plume de Renana Mor. Il s’articule autour de deux femmes religieuses, sous des noms d’emprunt, qui ont épousé par chiddoukh des hommes attirés par les hommes, sans le savoir. L’une l’a découvert après vingt et un ans de mariage ; à l’autre, le mari l’a dit trois semaines après les noces.",
+        "Toutes deux décrivent des années de distance, de reproches adressés à elles-mêmes et de solitude, sans personne à qui se confier. L’une raconte aussi l’accueil qu’elle a reçu au tribunal rabbinique, l’autre la violence à la maison et la rupture avec ses enfants après le divorce. C’est une lecture difficile.",
+        "À leurs côtés s’expriment deux professionnels. Le Dr Eyal Zak, travailleur social clinicien, souligne que le mariage avec une femme n’est pas une solution adaptée à la plupart des hommes homosexuels, et met en garde contre l’orientation vers les thérapies de conversion et contre la promesse que l’attirance passera avec le mariage. Meitalia Arusi, conseillère diplômée en sexologie, rapporte que la plupart des maris avaient consulté avant le mariage des rabbins qui les ont encouragés à se marier et à se taire, et elle demande aux rabbins de ne pas prendre sur eux une responsabilité qui ne relève pas de leur autorité.",
+        "L’article se termine en affirmant que la responsabilité revient, en fin de compte, au jeune homme lui-même, et qu’il a le devoir de ne pas se servir du mariage avec une femme comme d’une solution."
       ]
     },
   },
