@@ -822,7 +822,7 @@ window.I18N.fr = {
       ]},
       { q: 'Que se passe-t-il en cas de détresse aiguë ?', a: [
         'Si un message fait apparaître un risque réel pour la vie — la vôtre ou celle d’autrui — une obligation légale de signalement s’applique. Nous protégerons chaque détail non nécessaire, mais une prise de contact avec les services d’urgence peut être requise. Nous ferons alors tout effort pour vous joindre avant toute action, dans la mesure du possible.',
-        'Pour une aide immédiate en Israël — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:18003633363">1-800-363-363</a>.',
+        'Pour une aide immédiate en Israël — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:1800363363">1-800-363-363</a>.',
       ]},
       { q: 'Combien de temps les informations sont-elles conservées ?', a: [
         'Une prise de contact active est conservée pendant la durée du suivi. Six mois après la fin du suivi, les éléments identifiants sont supprimés, et seule subsiste une documentation anonymisée minimale, utile à la qualité et à la recherche interne.',

@@ -823,7 +823,7 @@ window.I18N.en = {
       ]},
       { q: 'What happens in acute distress?', a: [
         'If a message gives rise to a real concern for danger to life — yours or someone else’s — we are bound by legal duty to report. We will protect every detail that is not strictly necessary, but contact with emergency services may be required. In such a case we will make every effort to reach you before any action, where possible.',
-        'For immediate, urgent help in Israel — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:18003633363">1-800-363-363</a>.',
+        'For immediate, urgent help in Israel — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:1800363363">1-800-363-363</a>.',
       ]},
       { q: 'How long is information retained?', a: [
         'An active approach is retained for the duration of the contact. Six months after the contact ends, identifying details are deleted, and only minimal anonymous documentation needed for internal quality and research remains.',

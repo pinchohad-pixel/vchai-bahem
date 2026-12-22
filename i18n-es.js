@@ -822,7 +822,7 @@ window.I18N.es = {
       ]},
       { q: '¿Qué sucede en una crisis aguda?', a: [
         'Si de un mensaje surge un riesgo real para la vida — la tuya o la de otra persona — nos alcanza un deber legal de aviso. Protegeremos todo detalle que no sea imprescindible, pero puede ser necesario un contacto con los servicios de emergencia. En ese caso haremos todo lo posible por hablar contigo antes de cualquier paso, cuando sea factible.',
-        'Para ayuda urgente inmediata en Israel — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:18003633363">1-800-363-363</a>.',
+        'Para ayuda urgente inmediata en Israel — MDA <a href="tel:101">101</a>, ERAN <a href="tel:1201">1201</a>, NATAL <a href="tel:1800363363">1-800-363-363</a>.',
       ]},
       { q: '¿Cuánto tiempo se conserva la información?', a: [
         'Una comunicación activa se conserva durante la atención. Seis meses tras finalizar el contacto, los datos identificativos se eliminan y solo permanece una documentación anónima mínima, necesaria para calidad e investigación interna.',
