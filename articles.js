@@ -18,7 +18,7 @@ window.LIBRARY_ARTICLES = {
       "title": "ואין למו מכשול",
       "desc": "סקירה הלכתית של איסור משכב זכר אצל רש\"י, תוספות והרמב\"ם, וההשלכות המעשיות לעולמנו. מאת אוהד פיין-אזולאי, ראש המרכז למאבק בטיפולי המרה.",
       "attrKey": "author",
-      "minutes": 12,
+      "minutes": 9,
       "author": "אוהד פיין-אזולאי",
       "bodyKey": "ein_lamo_michshol"
     },
@@ -33,7 +33,7 @@ window.LIBRARY_ARTICLES = {
       "title": "תומכים בשתיקה",
       "desc": "הרב שלמה וילק על חמישה מבטים שונים על סוגיית הלהט״ב — הלכתי, מוסרי, חינוכי, רוחני, ותרבותי — ולמה ההלכה לבדה לא יכולה להכריע.",
       "attrKey": "guest",
-      "minutes": 11,
+      "minutes": 9,
       "author": "הרב שלמה וילק",
       "bodyKey": "tomchim_bshtika"
     },
@@ -48,7 +48,7 @@ window.LIBRARY_ARTICLES = {
       "title": "עדות מטיפולי המרה — שלמה",
       "desc": "שלמה פרייסבלום, 31, מספר על שש שנים שבהן ניסה \"לתקן\" את עצמו — מ-JONAH דרך מטפל בירושלים וסדנת Journey Into Manhood, עד הרגע שאמר \"עד כאן\". סרטון מהמרכז למאבק בטיפולי המרה. פורסם באישור.",
       "attrKey": "voice",
-      "minutes": 15,
+      "minutes": 7,
       "author": "שלמה פרייסבלום",
       "youtubeUrl": "https://www.youtube.com/watch?v=meNRX3n0H8I",
       "bodyKey": "shlomo_testimony"
@@ -291,7 +291,7 @@ window.LIBRARY_ARTICLES = {
       "title": "And There Shall Be No Stumbling Block",
       "desc": "A halakhic survey of the prohibition of mishkav zachar in Rashi, Tosafot, and the Rambam, with practical implications for our world. By Ohad Fine-Azoulay, head of the Anti–Conversion-Therapy Center.",
       "attrKey": "author",
-      "minutes": 14,
+      "minutes": 17,
       "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
@@ -306,7 +306,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Supporting in Silence",
       "desc": "Rabbi Shlomo Vilk on five different lenses for the LGBTQ+ question — halakhic, moral, educational, spiritual, and cultural — and why halakha alone cannot decide it.",
       "attrKey": "guest",
-      "minutes": 12,
+      "minutes": 15,
       "author": "Rabbi Shlomo Vilk",
       "bodyKey": "tomchim_bshtika"
     },
@@ -321,7 +321,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Testimony from conversion therapy — Shlomo",
       "desc": "Shlomo Preisblum, 31, on six years in which he tried to \"fix\" himself — from JONAH through a therapist in Jerusalem and the Journey Into Manhood workshop, until the moment he said \"enough.\" A video from the Anti–Conversion-Therapy Center. Published with permission.",
       "attrKey": "voice",
-      "minutes": 15,
+      "minutes": 11,
       "author": "Shlomo Preisblum",
       "youtubeUrl": "https://www.youtube.com/watch?v=meNRX3n0H8I",
       "bodyKey": "shlomo_testimony"
@@ -534,7 +534,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Et Il N’y Aura Pas d’Embûche",
       "desc": "Survol halakhique de l’interdit de mishkav zakhar chez Rachi, les Tossafot et le Rambam, et de ses conséquences pratiques pour notre monde. Par Ohad Fine-Azoulay, à la tête du Centre de lutte contre les thérapies de conversion.",
       "attrKey": "author",
-      "minutes": 11,
+      "minutes": 17,
       "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
@@ -549,7 +549,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Soutenir en silence",
       "desc": "Le Rav Shlomo Vilk sur cinq regards différents sur la question LGBT — halakhique, moral, éducatif, spirituel et culturel — et pourquoi la halakha seule ne peut trancher.",
       "attrKey": "guest",
-      "minutes": 12,
+      "minutes": 15,
       "author": "Rabbi Shlomo Vilk",
       "bodyKey": "tomchim_bshtika"
     },
@@ -564,7 +564,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Témoignage des thérapies de conversion — Shlomo",
       "desc": "Shlomo Preisblum, 31 ans, raconte six années où il a tenté de se « réparer » — de JONAH à un thérapeute à Jérusalem et l’atelier Journey Into Manhood, jusqu’au moment où il a dit « stop ». Une vidéo du Centre de lutte contre les thérapies de conversion. Publiée avec accord.",
       "attrKey": "voice",
-      "minutes": 15,
+      "minutes": 11,
       "author": "Shlomo Preisblum",
       "youtubeUrl": "https://www.youtube.com/watch?v=meNRX3n0H8I",
       "bodyKey": "shlomo_testimony"
@@ -777,7 +777,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Y no Habrá para Ellos Tropiezo",
       "desc": "Reseña halájica de la prohibición del mishkav zajar en Rashí, Tosafot y el Rambam, y de sus implicaciones prácticas para nuestro mundo. Por Ohad Fine-Azoulay, director del Centro contra las terapias de conversión.",
       "attrKey": "author",
-      "minutes": 11,
+      "minutes": 17,
       "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
@@ -792,7 +792,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Sostener en silencio",
       "desc": "El Rav Shlomo Vilk sobre cinco miradas distintas a la cuestión LGTB — halájica, moral, educativa, espiritual y cultural — y por qué la halajá sola no puede decidir.",
       "attrKey": "guest",
-      "minutes": 11,
+      "minutes": 15,
       "author": "Rabbi Shlomo Vilk",
       "bodyKey": "tomchim_bshtika"
     },
@@ -807,7 +807,7 @@ window.LIBRARY_ARTICLES = {
       "title": "Testimonio de las terapias de conversión — Shlomo",
       "desc": "Shlomo Preisblum, 31 años, cuenta seis años en los que intentó «repararse» — de JONAH a un terapeuta en Jerusalén y el taller Journey Into Manhood, hasta el momento en que dijo «hasta aquí». Un video del Centro contra las terapias de conversión. Publicado con autorización.",
       "attrKey": "voice",
-      "minutes": 15,
+      "minutes": 11,
       "author": "Shlomo Preisblum",
       "youtubeUrl": "https://www.youtube.com/watch?v=meNRX3n0H8I",
       "bodyKey": "shlomo_testimony"
@@ -1020,7 +1020,7 @@ window.LIBRARY_ARTICLES = {
       "title": "אין למו מכשול",
       "desc": "אַ הלכישע סקירה פֿון איסור משכב זכר בײַ רש״י, תוספות און רמב״ם, מיט די פּראַקטישע אויסשלאָסן פֿאַר אונדזער וועלט. פֿון אוהד פיין-אזולאי, ראש המרכז למאבק בטיפולי המרה.",
       "attrKey": "author",
-      "minutes": 6,
+      "minutes": 14,
       "author": "אוהד פיין-אזולאי",
       "bodyKey": "ein_lamo_michshol"
     },
@@ -1035,7 +1035,7 @@ window.LIBRARY_ARTICLES = {
       "title": "שטיצן אין שטילקייט",
       "desc": "הרב שלמה וילק וועגן פֿינף פאַרשידענע קוקווינקלען אויף די להט״בישע פֿראַגע — הלכישע, מוסרישע, חינוכישע, רוחנישע, און קולטורישע — און פֿאַר וואָס הלכה אַליין קען נישט מכריע זײַן.",
       "attrKey": "guest",
-      "minutes": 11,
+      "minutes": 14,
       "author": "הרב שלמה וילק",
       "bodyKey": "tomchim_bshtika"
     },
@@ -1050,7 +1050,7 @@ window.LIBRARY_ARTICLES = {
       "title": "אַ עדות פֿון קאָנווערזיע־טעראַפּיעס — שלמה",
       "desc": "שלמה פרייסבלום, 31, דערציילט וועגן זעקס יאָר ווען ער האָט געפּרוּווט זיך \"פֿאַרריכטן\" — פֿון JONAH דורך אַ באַהאַנדלער אין ירושלים און Journey Into Manhood, ביז דעם רגע ער האָט געזאָגט \"ביז דאָ\". אַ ווידעא פֿון דעם צענטער קעגן קאָנווערזיע־באַהאַנדלונגען. פּובליקירט מיט רשות.",
       "attrKey": "voice",
-      "minutes": 15,
+      "minutes": 12,
       "author": "שלמה פרייסבלום",
       "youtubeUrl": "https://www.youtube.com/watch?v=meNRX3n0H8I",
       "bodyKey": "shlomo_testimony"
