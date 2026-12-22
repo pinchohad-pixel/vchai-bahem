@@ -475,6 +475,23 @@ window.I18N.es = {
         "Sin embargo, hay sinagogas que quisieron inventar una categoría nueva, la de «hogar» (Household), y en esta categoría se incluirían también dos compañeros de vivienda que viven juntos, y todo lo semejante, y quisieron saber si es posible, bajo este nombre, reservar un lugar también a una pareja de hombres o a una pareja de mujeres. Respondí que, en mi humilde opinión, es posible y también es correcto, porque con ello no solo no se da aprobación a esta vida de pareja, sino que esta queda distinguida, con una distinción completa y manifiesta, en la forma en que se inscriben en la sinagoga, y hay en ello incluso un énfasis en la opinión de la Torá en este asunto. Con ello merecemos también acercar a las parejas homosexuales a una vida de Torá y mitzvot, y les evitamos la alienación comunitaria que ya se ha subrayado una y otra vez en nuestras palabras. Por lo tanto, parece que esta solución es una solución satisfactoria desde todos los puntos de vista que ya se han tratado."
       ]
     },
+    source_sheet_vchai_bahem: {
+      "paras": [
+        "Cuatro fuentes fundamentales del principio «y vivirá por ellos – y no que muera por ellos»: el versículo, dos pasajes del Talmud de Babilonia y el fallo del Rambam. Las fuentes se presentan tal como son, sin comentario y sin conclusión.",
+        "## Levítico 18:5",
+        "Y guardaréis Mis estatutos y Mis preceptos, que el hombre cumplirá y vivirá por ellos; Yo soy el Eterno.",
+        "## Talmud de Babilonia, Yomá 85b",
+        "Rabí Yosei hijo de Rabí Yehudá dice: «Mis Shabatot guardaréis» – se podría [pensar que se aplica] a todo; el versículo viene a decir: «Pero» – hizo una distinción. Rabí Yonatán ben Yosef dice: «Porque es santo para vosotros» – él está entregado en vuestras manos, y vosotros no estáis entregados en sus manos.",
+        "Rabí Shimón ben Menasia dice: «Y los hijos de Israel guardarán el Shabat» – dijo la Torá: profana por él un Shabat, para que guarde muchos Shabatot. Dijo Rav Yehudá que dijo Shmuel: si yo hubiera estado allí, habría dicho: la mía es mejor que la de ellos: «y vivirá por ellos» – y no que muera por ellos.",
+        "## Talmud de Babilonia, Sanhedrín 74a",
+        "Dijo Rabí Yojanán en nombre de Rabí Shimón ben Yehotzadak: votaron y concluyeron en el piso alto de la casa de Nitzé, en Lod: [en cuanto a] todas las transgresiones de la Torá, si le dicen a un hombre: «Transgrede y no serás matado», que transgreda y no sea matado, excepto la idolatría [avodá zará], las relaciones sexuales prohibidas [guilui arayot] y el derramamiento de sangre.",
+        "¿Y la idolatría no? Pero se ha enseñado [en una baraita]: dijo Rabí Yishmael: ¿de dónde [se aprende] que si le dijeron a un hombre: «Sirve a un ídolo y no serás matado», de dónde [se aprende] que lo sirva y no sea matado? El versículo viene a decir: «y vivirá por ellos» – y no que muera por ellos.",
+        "¿Se podría [pensar que] incluso en público? El versículo viene a decir: «Y no profanaréis Mi santo Nombre, y seré santificado».",
+        "## Rambam, Mishné Torá, Leyes de los fundamentos de la Torá 5:1–2",
+        "Toda la casa de Israel tiene el mandamiento de la santificación de este gran Nombre [kidush Hashem], como está dicho: «Y seré santificado en medio de los hijos de Israel». Y están advertidos de no profanarlo, como está dicho: «Y no profanaréis Mi santo Nombre». ¿Cómo es esto? Cuando un idólatra se alza y fuerza a un judío a transgredir uno de todos los mandamientos enunciados en la Torá, o lo matará, que transgreda y no sea matado, como está dicho acerca de los mandamientos: «que el hombre cumplirá y vivirá por ellos». Vivirá por ellos, y no que muera por ellos. Y si murió y no transgredió, es responsable de su propia vida.",
+        "¿En qué caso se dicen estas palabras? En los demás mandamientos, excepto la idolatría, las relaciones sexuales prohibidas y el derramamiento de sangre. Pero [en cuanto a] estas tres transgresiones, si le dice: «Transgrede una de ellas o serás matado», que sea matado y no transgreda. ¿En qué caso se dicen estas palabras? Cuando el idólatra busca su propio provecho, por ejemplo, si lo forzó a construirle su casa en Shabat o a cocinarle su guiso, o forzó a una mujer a tener relaciones con él, y cosas semejantes. Pero si buscó únicamente hacerlo transgredir los mandamientos: si estaba entre él y sí mismo, y no hay allí diez judíos, que transgreda y no sea matado. Y si lo forzó para hacerlo transgredir en [presencia de] diez judíos, que sea matado y no transgreda, aunque no haya buscado hacerlo transgredir más que uno solo de los demás mandamientos."
+      ]
+    },
   },
 
   conversation: {

@@ -263,6 +263,20 @@ window.LIBRARY_ARTICLES = {
       "author": "אוהד פיין-אזולאי",
       "minutes": 7,
       "bodyKey": "source_sheet_marriage"
+    },
+    {
+      "id": "he-source-sheet-vchai-bahem",
+      "topic": "משכב זכר",
+      "media": "דף־מקורות",
+      "lang": "עברית",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "he",
+      "title": "וחי בהם – המקורות",
+      "desc": "ארבעה מקורות יסוד לכלל \"וחי בהם – ולא שימות בהם\": הפסוק, שתי סוגיות בתלמוד הבבלי, ופסק הרמב\"ם. המקורות מובאים כלשונם, בלי פירוש.",
+      "attrKey": "team",
+      "minutes": 2,
+      "bodyKey": "source_sheet_vchai_bahem"
     }
   ],
   "en": [
@@ -431,6 +445,20 @@ window.LIBRARY_ARTICLES = {
       "attrKey": "team",
       "minutes": 5,
       "bodyKey": "source_sheet_homosexuality"
+    },
+    {
+      "id": "en-source-sheet-vchai-bahem",
+      "topic": "Sexual relations between men",
+      "media": "Source page",
+      "lang": "English",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "en",
+      "title": "“And He Shall Live by Them” – The Sources",
+      "desc": "Four foundational sources for the principle “and he shall live by them – and not that he should die by them”: the verse, two passages in the Babylonian Talmud, and the Rambam’s ruling. The sources are given as they stand, without commentary.",
+      "attrKey": "team",
+      "minutes": 3,
+      "bodyKey": "source_sheet_vchai_bahem"
     }
   ],
   "fr": [
@@ -599,6 +627,20 @@ window.LIBRARY_ARTICLES = {
       "attrKey": "team",
       "minutes": 5,
       "bodyKey": "source_sheet_homosexuality"
+    },
+    {
+      "id": "fr-source-sheet-vchai-bahem",
+      "topic": "Relations sexuelles entre hommes",
+      "media": "Feuillet de sources",
+      "lang": "Français",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "fr",
+      "title": "« Et il vivra par elles » – les sources",
+      "desc": "Quatre sources fondamentales du principe « et il vivra par elles – et non qu’il meure par elles » : le verset, deux passages du Talmud de Babylone et la décision du Rambam. Les sources sont citées telles quelles, sans commentaire.",
+      "attrKey": "team",
+      "minutes": 4,
+      "bodyKey": "source_sheet_vchai_bahem"
     }
   ],
   "es": [
@@ -767,6 +809,20 @@ window.LIBRARY_ARTICLES = {
       "attrKey": "team",
       "minutes": 5,
       "bodyKey": "source_sheet_homosexuality"
+    },
+    {
+      "id": "es-source-sheet-vchai-bahem",
+      "topic": "Relaciones sexuales entre hombres",
+      "media": "Hoja de fuentes",
+      "lang": "Español",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "es",
+      "title": "«Y vivirá por ellos» – Las fuentes",
+      "desc": "Cuatro fuentes fundamentales del principio «y vivirá por ellos – y no que muera por ellos»: el versículo, dos pasajes del Talmud de Babilonia y el fallo del Rambam. Las fuentes se presentan tal como son, sin comentario.",
+      "attrKey": "team",
+      "minutes": 3,
+      "bodyKey": "source_sheet_vchai_bahem"
     }
   ],
   "yi": [
@@ -935,6 +991,20 @@ window.LIBRARY_ARTICLES = {
       "author": "הרב יוני ראזענצווייג",
       "minutes": 13,
       "bodyKey": "rosenzweig_ch24"
+    },
+    {
+      "id": "yi-source-sheet-vchai-bahem",
+      "topic": "משכב זכר",
+      "media": "מקורות־בלאַט",
+      "lang": "ייִדיש",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "yi",
+      "title": "וחי בהם – די מקורות",
+      "desc": "פיר יסודות'דיגע מקורות צום כלל \"וחי בהם – ולא שימות בהם\": דער פסוק, צוויי סוגיות אין תלמוד בבלי, און דער פסק פונעם רמב\"ם. די מקורות ווערן געברענגט אין זייער אריגינעלן לשון, אן טייטש און אן א פירוש.",
+      "attrKey": "team",
+      "minutes": 2,
+      "bodyKey": "source_sheet_vchai_bahem"
     }
   ]
 };
