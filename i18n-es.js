@@ -2,6 +2,21 @@
 window.I18N.es = {
   meta: { documentTitle: 'V’Chai BaHem · Te vemos. Te escuchamos. Aquí.' },
 
+  /* Interface microcopy (accessibility labels, loading states). */
+  ui: {
+    skipToContent: 'Saltar al contenido principal',
+    mainNav: 'Navegación principal',
+    menu: 'Menú',
+    menuOpen: 'Abrir el menú',
+    menuClose: 'Cerrar el menú',
+    language: 'Idioma',
+    emergencyAria: 'Teléfonos de emergencia',
+    formLoading: 'Cargando el formulario…',
+    formFallback: '¿No se carga el formulario? Ábrelo en una pestaña nueva',
+    readingProgress: 'Progreso de lectura',
+    backToTop: 'Volver arriba',
+  },
+
   header: {
     logoAria: 'V’Chai BaHem — inicio',
     nav: {

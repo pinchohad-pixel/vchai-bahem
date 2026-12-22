@@ -2,6 +2,21 @@
 window.I18N.en = {
   meta: { documentTitle: 'V’Chai BaHem · We see you. We hear you. Here.' },
 
+  /* Interface microcopy (accessibility labels, loading states). */
+  ui: {
+    skipToContent: 'Skip to main content',
+    mainNav: 'Main navigation',
+    menu: 'Menu',
+    menuOpen: 'Open menu',
+    menuClose: 'Close menu',
+    language: 'Language',
+    emergencyAria: 'Emergency phone numbers',
+    formLoading: 'Loading the form…',
+    formFallback: 'Form not loading? Open it in a new tab',
+    readingProgress: 'Reading progress',
+    backToTop: 'Back to top',
+  },
+
   header: {
     logoAria: 'V’Chai BaHem — home',
     nav: {

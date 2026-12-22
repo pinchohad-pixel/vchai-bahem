@@ -55,7 +55,9 @@ function NewsletterSignup({ locale }) {
     return (
       <section className="vh-newsletter vh-newsletter--done">
         <div className="container narrow">
-          <p className="vh-newsletter__thanks">{copy.thanks}</p>
+          <div className="vh-card vh-newsletter__card">
+            <p className="vh-newsletter__thanks" role="status">{copy.thanks}</p>
+          </div>
         </div>
       </section>
     );
@@ -64,28 +66,30 @@ function NewsletterSignup({ locale }) {
   return (
     <section className="vh-newsletter" aria-labelledby="vh-newsletter-title">
       <div className="container narrow">
-        <h2 className="vh-newsletter__title" id="vh-newsletter-title">{copy.title}</h2>
-        <p className="vh-newsletter__desc">{copy.desc}</p>
-        <p className="vh-newsletter__promise">{copy.promise}</p>
+        <div className="vh-card vh-newsletter__card">
+          <h2 className="vh-newsletter__title" id="vh-newsletter-title">{copy.title}</h2>
+          <p className="vh-newsletter__desc">{copy.desc}</p>
+          <p className="vh-hint vh-newsletter__promise">{copy.promise}</p>
 
-        <form className="vh-newsletter__form" onSubmit={submit} noValidate>
-          <label className="vh-visually-hidden" htmlFor="vh-newsletter-email">
-            {copy.emailLabel}
-          </label>
-          <input
-            id="vh-newsletter-email"
-            type="email"
-            inputMode="email"
-            autoComplete="email"
-            className="vh-newsletter__input"
-            placeholder={copy.emailPlaceholder}
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-          />
-          <button type="submit" className="vh-btn" disabled={state === 'sending'}>
-            {state === 'sending' ? copy.sending : copy.cta}
-          </button>
-        </form>
+          <form className="vh-newsletter__form" onSubmit={submit} noValidate>
+            <label className="vh-label" htmlFor="vh-newsletter-email">
+              {copy.emailLabel}
+            </label>
+            <input
+              id="vh-newsletter-email"
+              type="email"
+              inputMode="email"
+              autoComplete="email"
+              className="vh-input vh-newsletter__input"
+              placeholder={copy.emailPlaceholder}
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
+            <button type="submit" className="vh-btn vh-btn--primary" disabled={state === 'sending'}>
+              {state === 'sending' ? copy.sending : copy.cta}
+            </button>
+          </form>
+        </div>
       </div>
     </section>
   );

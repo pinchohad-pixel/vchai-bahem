@@ -4,6 +4,21 @@
 window.I18N.he = {
   meta: { documentTitle: 'וחי בהם · רואים אותך. שומעים אותך. כאן.' },
 
+  /* Interface microcopy (accessibility labels, loading states). */
+  ui: {
+    skipToContent: 'דילוג לתוכן הראשי',
+    mainNav: 'ניווט ראשי',
+    menu: 'תפריט',
+    menuOpen: 'פתיחת התפריט',
+    menuClose: 'סגירת התפריט',
+    language: 'שפה',
+    emergencyAria: 'מספרי טלפון לשעת חירום',
+    formLoading: 'הטופס נטען…',
+    formFallback: 'הטופס לא נטען? אפשר לפתוח אותו בלשונית חדשה',
+    readingProgress: 'התקדמות בקריאה',
+    backToTop: 'חזרה לראש העמוד',
+  },
+
   header: {
     logoAria: 'וחי בהם — דף הבית',
     nav: {

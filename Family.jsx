@@ -1,26 +1,38 @@
 /* global React, t */
 
-function ResourceCard({ topic, title, desc, cta, onOpen }) {
+/* Resource tile — shared by Family and Professionals.
+   It is presented as a control (role="button", keyboard-operable, hover
+   lift, blue call-to-action + arrow) only when it has a real action
+   (`onOpen`). Without one it is a plain, static tile.
+   `tone`  — .vh-tag colour of the kicker (lavender | sage | sky | plum).
+   `level` — heading level of the title (2 or 3; default 3). */
+function ResourceCard({ topic, title, desc, cta, onOpen, tone, level }) {
+  const interactive = typeof onOpen === 'function';
+  const TitleTag = level === 2 ? 'h2' : 'h3';
+  const action = interactive
+    ? {
+        role: 'button',
+        tabIndex: 0,
+        onClick: onOpen,
+        onKeyDown: (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            onOpen();
+          }
+        },
+      }
+    : {};
   return (
-    <article
-      className="vh-libcard vh-libcard--noicon"
-      role="button"
-      tabIndex={0}
-      onClick={onOpen}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          onOpen();
-        }
-      }}
-    >
-      {topic && <div className="vh-libcard__topic">{topic}</div>}
-      <h3 className="vh-libcard__title">{title}</h3>
-      <p className="vh-libcard__desc vh-libcard__desc--long">{desc}</p>
-      <div className="vh-libcard__foot vh-libcard__foot--cta">
-        <span className="vh-libcard__attr vh-libcard__attr--ghost">{cta}</span>
-        <span className="vh-libcard__arrow" aria-hidden="true">→</span>
-      </div>
+    <article className={'vh-tile' + (interactive ? ' vh-tile--action' : '')} {...action}>
+      {topic && <span className={'vh-tag vh-tile__tag' + (tone ? ' vh-tag--' + tone : '')}>{topic}</span>}
+      <TitleTag className="vh-tile__title">{title}</TitleTag>
+      <p className="vh-tile__desc">{desc}</p>
+      {cta && (
+        <div className="vh-tile__foot">
+          <span className="vh-tile__cta">{cta}</span>
+          {interactive && <span className="vh-arrow" aria-hidden="true" />}
+        </div>
+      )}
     </article>
   );
 }
@@ -30,53 +42,27 @@ function Family({ locale, onOpenTalkPrefill, onOpenLibraryTopic }) {
   const familyTopicLabel = t(locale, 'family.familyTopicLabel');
   const talkPrefill = t(locale, 'family.talkPrefill');
 
+  /* Only cards that declare an action lead somewhere. */
+  const actionFor = (c) => {
+    if (c.action === 'talk-family') return () => onOpenTalkPrefill(talkPrefill);
+    if (c.action === 'library-family') return () => onOpenLibraryTopic(familyTopicLabel);
+    return undefined;
+  };
+
   return (
-    <section className="vh-page">
-      <div className="container narrow">
-        <div className="vh-section-head" style={{ marginBottom: 28 }}>
-          <span className="vh-section-head__corner tr" />
-          <span className="vh-section-head__corner tl" />
-          <span className="vh-section-head__corner br" />
-          <span className="vh-section-head__corner bl" />
-          <h2>{t(locale, 'family.title')}</h2>
-        </div>
-
-        <p
-          style={{
-            fontFamily: 'var(--font-display)',
-            fontWeight: 300,
-            fontSize: 21,
-            lineHeight: 1.55,
-            color: 'var(--ink-body)',
-            margin: '0 0 8px',
-            letterSpacing: 0,
-            maxWidth: 640,
-          }}
-        >
-          {t(locale, 'family.lede1')}
-        </p>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: 15,
-            lineHeight: 1.7,
-            color: 'var(--ink-soft)',
-            margin: '12px 0 0',
-            maxWidth: 580,
-          }}
-        >
-          {t(locale, 'family.lede2')}
-        </p>
-
-        <div className="vh-divider" aria-hidden="true">
-          <div className="vh-divider__rule" />
-          <div className="vh-divider__diamond" />
-          <div className="vh-divider__rule" />
+    <section className="vh-family">
+      <div className="vh-family__head">
+        <div className="container">
+          <div className="vh-pagehead">
+            <h1 className="vh-pagehead__title">{t(locale, 'family.title')}</h1>
+            <p className="vh-pagehead__lede">{t(locale, 'family.lede1')}</p>
+            <p className="vh-pagehead__note">{t(locale, 'family.lede2')}</p>
+          </div>
         </div>
       </div>
 
       <div className="container">
-        <ul className="vh-libgrid">
+        <ul className="vh-tiles vh-family__tiles">
           {cards.map((c, i) => (
             <li key={i}>
               <ResourceCard
@@ -84,10 +70,9 @@ function Family({ locale, onOpenTalkPrefill, onOpenLibraryTopic }) {
                 title={c.title}
                 desc={c.desc}
                 cta={c.cta}
-                onOpen={() => {
-                  if (c.action === 'talk-family') onOpenTalkPrefill(talkPrefill);
-                  else if (c.action === 'library-family') onOpenLibraryTopic(familyTopicLabel);
-                }}
+                tone="lavender"
+                level={2}
+                onOpen={actionFor(c)}
               />
             </li>
           ))}

@@ -1,15 +1,57 @@
 /* global React, t */
 
 /* Render a single body paragraph. Lines prefixed with "## " are rendered
-   as a section heading (h3). Otherwise plain <p>. Keeps the i18n payload
+   as a section heading. Otherwise plain <p>. Keeps the i18n payload
    as a flat `paras` array; the body's structure is encoded inside the
    strings, not in the React tree. */
 function ArticlePara({ text, idx }) {
   if (typeof text !== 'string') return null;
   if (text.indexOf('## ') === 0) {
-    return <h3 className="vh-article__h3" key={'h' + idx}>{text.slice(3)}</h3>;
+    return <h2 className="vh-article__h3" key={'h' + idx}>{text.slice(3)}</h2>;
   }
   return <p key={'p' + idx}>{text}</p>;
+}
+
+/* Reading progress: a thin bar pinned to the top edge of the viewport.
+   It measures progress through the ARTICLE (its parent section), not the whole
+   document, so it is full when the end of the article reaches the bottom of
+   the screen. Decorative only (aria-hidden); scroll-driven, so there is
+   nothing to animate for people who prefer reduced motion. */
+function ArticleProgress() {
+  const barRef = React.useRef(null);
+
+  React.useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const bar = barRef.current;
+      if (!bar) return;
+      const track = bar.parentNode;
+      const article = track && track.parentNode;
+      if (!article || !article.getBoundingClientRect) return;
+      const scrolled = window.pageYOffset || document.documentElement.scrollTop || 0;
+      const end = article.getBoundingClientRect().bottom + scrolled - window.innerHeight;
+      const ratio = end > 0 ? Math.min(1, Math.max(0, scrolled / end)) : 0;
+      bar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+    };
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  return (
+    <div className="vh-progress" aria-hidden="true">
+      <div className="vh-progress__bar" ref={barRef} />
+    </div>
+  );
 }
 
 /* YouTube Lite: privacy-first embed.
@@ -20,6 +62,7 @@ function ArticlePara({ text, idx }) {
    the very act of reading leaking identifying tracking data. */
 function YouTubeLite({ url, title, playLabel }) {
   const [activated, setActivated] = React.useState(false);
+  const [thumbFailed, setThumbFailed] = React.useState(false);
 
   const videoId = React.useMemo(() => {
     const s = url || '';
@@ -48,12 +91,24 @@ function YouTubeLite({ url, title, playLabel }) {
   return (
     <button
       type="button"
-      className="vh-yt-embed vh-yt-embed--placeholder"
+      className={'vh-yt-embed vh-yt-embed--placeholder' + (thumbFailed ? ' vh-yt-embed--nothumb' : '')}
       onClick={() => setActivated(true)}
       aria-label={(title ? title + ' — ' : '') + (playLabel || 'Play video')}
     >
-      <img src={thumbUrl} alt="" className="vh-yt-embed__thumb" loading="lazy" />
-      <span className="vh-yt-embed__playicon" aria-hidden="true">▶</span>
+      {!thumbFailed && (
+        <img
+          src={thumbUrl}
+          alt=""
+          className="vh-yt-embed__thumb"
+          loading="lazy"
+          onError={() => setThumbFailed(true)}
+        />
+      )}
+      <span className="vh-yt-embed__playicon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M8.5 5.6v12.8a.6.6 0 0 0 .92.5l9.9-6.4a.6.6 0 0 0 0-1L9.42 5.1a.6.6 0 0 0-.92.5z" fill="currentColor" />
+        </svg>
+      </span>
     </button>
   );
 }
@@ -69,6 +124,12 @@ function Article({ locale, article, onBack }) {
      the page chrome stays in the UI locale. */
   const bodyLocale = article.langCode || locale;
   const isCrossLang = bodyLocale !== locale;
+
+  /* Everything that belongs to the article itself (topic, title, author,
+     body) is set in the article's direction; interface text keeps the
+     direction of the UI locale, isolated where the two meet. */
+  const uiDir = (locale === 'he' || locale === 'yi') ? 'rtl' : 'ltr';
+  const bodyDir = (bodyLocale === 'he' || bodyLocale === 'yi') ? 'rtl' : 'ltr';
 
   const bodyKey = article.bodyKey;
   const body = bodyKey ? t(bodyLocale, 'article.' + bodyKey) : null;
@@ -99,25 +160,39 @@ function Article({ locale, article, onBack }) {
     : (locale === 'yi') ? 'שפּילן דעם ווידעא'
     : 'Play video';
 
+  const backLabel = t(locale, 'article.back');
+
   return (
-    <section className="vh-article">
+    <section className="vh-article" aria-labelledby="vh-article-title">
+      <ArticleProgress />
       <div className="container narrow">
-        <button type="button" className="vh-article__back" onClick={onBack}>
-          {t(locale, 'article.back')}
+        <button type="button" className="vh-btn vh-btn--ghost vh-btn--sm vh-article__back" onClick={onBack}>
+          <span className="vh-arrow vh-arrow--back" aria-hidden="true" />
+          {backLabel}
         </button>
-        <div className="vh-article__eyebrow">
-          {article.topic} · {article.minutes} {minutesUnit}
+
+        <div className="vh-article__head" lang={bodyLocale} dir={bodyDir}>
+          <div className="vh-article__kicker">
+            <span className="vh-tag vh-tag--sage">{article.topic}</span>
+            <span className="vh-eyebrow" lang={locale} dir={uiDir}>
+              {article.minutes} {minutesUnit}
+            </span>
+          </div>
+          <h1 className="vh-article__title" id="vh-article-title">{article.title}</h1>
+          {article.author && (
+            <div className="vh-article__byline">{article.author}</div>
+          )}
+          <div className="vh-article__meta">
+            <span lang={locale} dir={uiDir}>{t(locale, 'article.publishedMeta')}</span>
+          </div>
         </div>
-        <h1 className="vh-article__title">{article.title}</h1>
-        {article.author && (
-          <div className="vh-article__byline">{article.author}</div>
-        )}
-        <div className="vh-article__meta">{t(locale, 'article.publishedMeta')}</div>
+
+        <hr className="vh-rule vh-article__rule" />
 
         <blockquote className="vh-article__epigraph">
           <p lang="he" dir="rtl">
             {t(locale, 'hero.verseLine')}{' '}
-            <strong style={{ color: 'var(--ink-body)', fontWeight: 700 }}>
+            <strong className="vh-article__epigraph-emph">
               {t(locale, 'hero.verseEmph')}
             </strong>
           </p>
@@ -138,18 +213,18 @@ function Article({ locale, article, onBack }) {
           <div
             className="vh-article__body"
             lang={bodyLocale}
-            dir={bodyLocale === 'he' || bodyLocale === 'yi' ? 'rtl' : 'ltr'}
+            dir={bodyDir}
           >
             {paras.map((p, i) => <ArticlePara key={'p' + i} text={p} idx={i} />)}
-            {sub1 && <h3 className="vh-article__h3">{sub1}</h3>}
+            {sub1 && <h2 className="vh-article__h3">{sub1}</h2>}
             {sub1Paras.map((p, i) => <p key={'s1' + i}>{p}</p>)}
-            {sub2 && <h3 className="vh-article__h3">{sub2}</h3>}
+            {sub2 && <h2 className="vh-article__h3">{sub2}</h2>}
             {sub2Paras.map((p, i) => <p key={'s2' + i}>{p}</p>)}
             {footnotes.length > 0 && (
               <React.Fragment>
-                <h3 className="vh-article__h3 vh-article__h3--footnotes">
+                <h2 className="vh-article__h3 vh-article__h3--footnotes">
                   {footnotesHeading || ''}
-                </h3>
+                </h2>
                 <ol className="vh-article__footnotes">
                   {footnotes.map((f, i) => <li key={'fn' + i}>{f}</li>)}
                 </ol>
@@ -157,13 +232,21 @@ function Article({ locale, article, onBack }) {
             )}
           </div>
         ) : (
-          <div className="vh-article__body">
-            <p>{article.desc}</p>
-            <p className="vh-article__placeholder" style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>
+          <div className="vh-article__body vh-article__body--pending">
+            <p lang={bodyLocale} dir={bodyDir}>{article.desc}</p>
+            <p className="vh-article__placeholder">
               {placeholderLine}
             </p>
           </div>
         )}
+
+        <hr className="vh-rule vh-article__endrule" />
+        <div className="vh-article__end">
+          <button type="button" className="vh-btn vh-btn--secondary vh-article__endback" onClick={onBack}>
+            <span className="vh-arrow vh-arrow--back" aria-hidden="true" />
+            {backLabel}
+          </button>
+        </div>
       </div>
     </section>
   );

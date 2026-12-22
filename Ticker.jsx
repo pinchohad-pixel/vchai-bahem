@@ -1,10 +1,9 @@
 /* global React, t */
-const { useEffect: useEffect_T, useState: useState_T } = React;
 
 /* ─── Content ticker ───
    A slow, continuously-scrolling strip of Beit Midrash items, shown on the
-   home page between the hero lede and the gates. Each item opens its
-   article directly (same flow as the library cards).
+   home page between the hero and the gates. Each item opens its article
+   directly (same flow as the library cards).
 
    Accessibility / motion:
    - Pauses on hover and on keyboard focus (focus-within).
@@ -15,8 +14,8 @@ const { useEffect: useEffect_T, useState: useState_T } = React;
 */
 
 function usePrefersReducedMotionT() {
-  const [reduced, setReduced] = useState_T(false);
-  useEffect_T(() => {
+  const [reduced, setReduced] = React.useState(false);
+  React.useEffect(() => {
     if (!window.matchMedia) return;
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     const onChange = () => setReduced(!!mq.matches);
@@ -49,7 +48,10 @@ function Ticker({ locale, onOpenArticle }) {
   return (
     <section className="vh-ticker" aria-label={aria}>
       <div className="container">
-        <h2 className="vh-ticker__title">{title}</h2>
+        <h2 className="vh-ticker__title">
+          <span className="vh-ticker__mark" aria-hidden="true" />
+          {title}
+        </h2>
       </div>
       <div className={'vh-ticker__viewport' + (loop ? '' : ' vh-ticker__viewport--static')}>
         <ul
@@ -70,7 +72,7 @@ function Ticker({ locale, onOpenArticle }) {
                   tabIndex={isCopy ? -1 : 0}
                   onClick={() => onOpenArticle(it)}
                 >
-                  <span className="vh-ticker__topic">{it.topic}</span>
+                  <span className="vh-ticker__topic vh-tag vh-tag--sage">{it.topic}</span>
                   <span className="vh-ticker__name">{it.title}</span>
                 </button>
               </li>

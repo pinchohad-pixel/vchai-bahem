@@ -1,16 +1,45 @@
 <!doctype html>
-<!-- @dsCard group="UI Kit — Website" name="Website UI kit" subtitle="Hero with tree-growing reveal + Library/Conversation gates" viewport="1280x980" -->
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Unlisted by design: reachable via direct link, not via search engines. -->
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF8F3">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
 <title>וחי בהם · רואים אותך. שומעים אותך. כאן.</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="preload" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<style>
+/* First paint, before the app boots: a calm placeholder instead of a blank page. */
+.vh-splash{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#FAF8F3;color:#1B1A17}
+.vh-splash img{width:112px;height:auto;opacity:.92}
+.vh-splash__name{font-family:'Frank Ruhl Libre',Georgia,serif;font-size:26px;font-weight:500}
+.vh-splash__bar{width:72px;height:2px;border-radius:2px;background:#E6E0D3;overflow:hidden;position:relative}
+.vh-splash__bar::after{content:'';position:absolute;inset:0;width:40%;background:#2F5F9E;border-radius:2px;animation:vh-splash 1.2s ease-in-out infinite alternate}
+@keyframes vh-splash{from{transform:translateX(-60%)}to{transform:translateX(210%)}}
+@media (prefers-reduced-motion:reduce){.vh-splash__bar::after{animation:none;width:100%;opacity:.5}}
+</style>
 </head>
 <body>
-<div id="app"></div>
+<div id="app">
+  <div class="vh-splash" role="status" aria-label="וחי בהם">
+    <img src="assets/logo.svg" alt="" width="112" height="107">
+    <span class="vh-splash__name" lang="he" dir="rtl">וחי בהם</span>
+    <span class="vh-splash__bar" aria-hidden="true"></span>
+  </div>
+</div>
+<noscript>
+  <p style="max-width:34em;margin:2rem auto;padding:0 1.25rem;font:17px/1.7 Arial,sans-serif;text-align:center" lang="he" dir="rtl">
+    כדי לצפות באתר יש להפעיל JavaScript בדפדפן.<br><span lang="en" dir="ltr">Please enable JavaScript to view this site.</span>
+  </p>
+</noscript>
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
@@ -36,10 +65,10 @@
 <script type="text/babel" src="Article.jsx"></script>
 <script type="text/babel" src="Conversation.jsx"></script>
 <script type="text/babel" src="EmergencyFooter.jsx"></script>
+<script type="text/babel" src="About.jsx"></script>
 <script type="text/babel" src="Family.jsx"></script>
 <script type="text/babel" src="Professionals.jsx"></script>
 <script type="text/babel" src="Privacy.jsx"></script>
-<script type="text/babel" src="Landing.jsx"></script>
 <script type="text/babel" src="App.jsx"></script>
 </body>
 </html>
