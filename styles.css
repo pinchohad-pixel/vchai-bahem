@@ -1274,6 +1274,7 @@ a:hover > .vh-arrow, button:hover > .vh-arrow, .vh-btn:hover .vh-arrow { transfo
   font-size: var(--fs-sm); line-height: 1.7; color: var(--ink-2);
 }
 .vh-article__footnotes--plain { list-style: none; padding-inline-start: 0; }
+.vh-article__fnref { font-size: .7em; line-height: 0; color: var(--ink-3); margin-inline-start: .1em; }
 .vh-article__footnotes > li + li { margin-block-start: .5em; }
 .vh-article__footnotes > li::marker { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 

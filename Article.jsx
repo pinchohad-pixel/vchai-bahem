@@ -9,6 +9,17 @@ function ArticlePara({ text, idx }) {
   if (text.indexOf('## ') === 0) {
     return <h2 className="vh-article__h3" key={'h' + idx}>{text.slice(3)}</h2>;
   }
+  /* A footnote marker written [^3] in the text is shown as a small raised number. */
+  if (text.indexOf('[^') !== -1) {
+    const parts = text.split(/\[\^(\d+)\]/);
+    return (
+      <p key={'p' + idx}>
+        {parts.map((part, i) => (i % 2 === 1)
+          ? <sup className="vh-article__fnref" key={'r' + i}>{part}</sup>
+          : part)}
+      </p>
+    );
+  }
   return <p key={'p' + idx}>{text}</p>;
 }
 
