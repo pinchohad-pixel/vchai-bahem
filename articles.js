@@ -520,6 +520,36 @@ window.LIBRARY_ARTICLES = {
       "professionalReference": true,
       "minutes": 8,
       "bodyKey": "katz_summary"
+    },
+    {
+      "id": "en-source-sheet-lo-yilbash",
+      "topic": "Transgender",
+      "media": "Source page",
+      "lang": "English",
+      "topicKey": "transgender",
+      "mediaKey": "source-page",
+      "langCode": "en",
+      "title": "The Unfolding of the Prohibition of “Lo Yilbash” [“He Shall Not Wear”] – From Scripture to the Acharonim [Later Authorities]",
+      "desc": "A source sheet by Ohad Fine-Azoulay: twelve sources on the prohibition of “lo yilbash” [“he shall not wear”] and on the custom of dressing up on Purim, from the verse in Deuteronomy to the Shach. The sources are given as they stand in the original sheet, in its order.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 5,
+      "bodyKey": "source_sheet_lo_yilbash"
+    },
+    {
+      "id": "en-source-sheet-marriage",
+      "topic": "Marriage and sanctity",
+      "media": "Source page",
+      "lang": "English",
+      "topicKey": "marriage-and-sanctity",
+      "mediaKey": "source-page",
+      "langCode": "en",
+      "title": "The Halakhic Effect [Chalut] of Marriage in Gay Couplehood",
+      "desc": "A source sheet by Ohad Fine-Azoulay: twenty-one sources – from the Talmud, the Midrash, Scripture and its commentators, the Rambam and the Tur – on man and woman, ketubah [marriage contract] and holiness. The sources are given as they stand in the original sheet, in its order.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 14,
+      "bodyKey": "source_sheet_marriage"
     }
   ],
   "fr": [
@@ -763,6 +793,36 @@ window.LIBRARY_ARTICLES = {
       "professionalReference": true,
       "minutes": 8,
       "bodyKey": "katz_summary"
+    },
+    {
+      "id": "fr-source-sheet-lo-yilbash",
+      "topic": "Transgenre",
+      "media": "Feuillet de sources",
+      "lang": "Français",
+      "topicKey": "transgender",
+      "mediaKey": "source-page",
+      "langCode": "fr",
+      "title": "Le parcours de l’interdit de « Lo Yilbach » [« il ne revêtira pas »] – de la Bible aux A’haronim [décisionnaires tardifs]",
+      "desc": "Une feuille de sources par Ohad Fine-Azoulay : douze sources sur l’interdit de « lo yilbach » [« il ne revêtira pas »] et sur la coutume de se déguiser à Pourim, du verset du Deutéronome jusqu’au Chakh. Les sources sont citées telles qu’elles figurent dans la feuille originale, selon son ordre.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 6,
+      "bodyKey": "source_sheet_lo_yilbash"
+    },
+    {
+      "id": "fr-source-sheet-marriage",
+      "topic": "Mariage et sainteté",
+      "media": "Feuillet de sources",
+      "lang": "Français",
+      "topicKey": "marriage-and-sanctity",
+      "mediaKey": "source-page",
+      "langCode": "fr",
+      "title": "L’effet halakhique [’halout] du mariage dans le couple gay",
+      "desc": "Une feuille de sources par Ohad Fine-Azoulay : vingt et une sources – du Talmud, du Midrach, de la Bible et de ses commentateurs, du Rambam et du Tour – sur l’homme et la femme, la ketouba [contrat de mariage] et la sainteté. Les sources sont citées telles qu’elles figurent dans la feuille originale, selon son ordre.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 14,
+      "bodyKey": "source_sheet_marriage"
     }
   ],
   "es": [
@@ -1006,6 +1066,36 @@ window.LIBRARY_ARTICLES = {
       "professionalReference": true,
       "minutes": 8,
       "bodyKey": "katz_summary"
+    },
+    {
+      "id": "es-source-sheet-lo-yilbash",
+      "topic": "Transgénero",
+      "media": "Hoja de fuentes",
+      "lang": "Español",
+      "topicKey": "transgender",
+      "mediaKey": "source-page",
+      "langCode": "es",
+      "title": "El recorrido de la prohibición de «Lo Yilbash» [«no vestirá»] – de la Biblia a los Ajaronim [autoridades posteriores]",
+      "desc": "Una hoja de fuentes de Ohad Fine-Azoulay: doce fuentes sobre la prohibición de «lo yilbash» [«no vestirá»] y sobre la costumbre de disfrazarse en Purim, desde el versículo del libro de Deuteronomio hasta el Shaj. Las fuentes se presentan tal como están en la hoja original, según su orden.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 5,
+      "bodyKey": "source_sheet_lo_yilbash"
+    },
+    {
+      "id": "es-source-sheet-marriage",
+      "topic": "Matrimonio y santidad",
+      "media": "Hoja de fuentes",
+      "lang": "Español",
+      "topicKey": "marriage-and-sanctity",
+      "mediaKey": "source-page",
+      "langCode": "es",
+      "title": "El efecto halájico [jalut] del matrimonio en la pareja gay",
+      "desc": "Una hoja de fuentes de Ohad Fine-Azoulay: veintiuna fuentes – del Talmud, el Midrash, la Biblia y sus comentaristas, el Rambam y el Tur – sobre el hombre y la mujer, la ketubá [contrato matrimonial] y la santidad. Las fuentes se presentan tal como están en la hoja original, según su orden.",
+      "attrKey": "author",
+      "author": "Ohad Fine-Azoulay",
+      "minutes": 13,
+      "bodyKey": "source_sheet_marriage"
     }
   ],
   "yi": [
@@ -1249,6 +1339,36 @@ window.LIBRARY_ARTICLES = {
       "professionalReference": true,
       "minutes": 7,
       "bodyKey": "katz_summary"
+    },
+    {
+      "id": "yi-source-sheet-lo-yilbash",
+      "topic": "טראַנסגענדער",
+      "media": "מקורות־בלאַט",
+      "lang": "ייִדיש",
+      "topicKey": "transgender",
+      "mediaKey": "source-page",
+      "langCode": "yi",
+      "title": "דער גלגול פונעם איסור \"לא ילבש\" – פון מקרא ביז די אחרונים",
+      "desc": "א דף מקורות פון אוהד פיין-אזולאי: צוועלף מקורות איבערן איסור \"לא ילבש\" און איבערן מנהג זיך צו פארשטעלן פורים, פונעם פסוק אין ספר דברים ביזן ש\"ך. די מקורות ווערן געברענגט אזוי ווי זיי שטייען אינעם אריגינעלן דף, לויט זיין סדר, אין זייער אריגינעלן לשון, אן טייטש.",
+      "attrKey": "author",
+      "author": "אוהד פיין-אזולאי",
+      "minutes": 3,
+      "bodyKey": "source_sheet_lo_yilbash"
+    },
+    {
+      "id": "yi-source-sheet-marriage",
+      "topic": "משפּחה",
+      "media": "מקורות־בלאַט",
+      "lang": "ייִדיש",
+      "topicKey": "family",
+      "mediaKey": "source-page",
+      "langCode": "yi",
+      "title": "חלות הנישואין בזוגיות גאה",
+      "desc": "א דף מקורות פון אוהד פיין-אזולאי: איין און צוואנציג מקורות – פון תלמוד, פון מדרש, פון מקרא און זיינע מפרשים, פונעם רמב\"ם און פונעם טור – איבער איש ואשה, כתובה און קדושה. די מקורות ווערן געברענגט אזוי ווי זיי שטייען אינעם אריגינעלן דף, לויט זיין סדר, אין זייער אריגינעלן לשון, אן טייטש.",
+      "attrKey": "author",
+      "author": "אוהד פיין-אזולאי",
+      "minutes": 7,
+      "bodyKey": "source_sheet_marriage"
     }
   ]
 };
