@@ -225,7 +225,9 @@ function Article({ locale, article, onBack }) {
                 <h2 className="vh-article__h3 vh-article__h3--footnotes">
                   {footnotesHeading || ''}
                 </h2>
-                <ol className="vh-article__footnotes">
+                {/* footnotesNumbered: each note already opens with the number it
+                    has in the source, so the list adds no numbering of its own. */}
+                <ol className={'vh-article__footnotes' + (body.footnotesNumbered ? ' vh-article__footnotes--plain' : '')}>
                   {footnotes.map((f, i) => <li key={'fn' + i}>{f}</li>)}
                 </ol>
               </React.Fragment>
