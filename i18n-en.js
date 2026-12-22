@@ -108,7 +108,7 @@ window.I18N.en = {
 
   article: {
     back: 'Back to library',
-    publishedMeta: 'Published by the team · Last updated a month ago',
+    publishedMeta: 'Published by the team',
     placeholder: 'This article is in preparation. The full piece will be published in the future, with the author\'s permission.',
     footnotesHeading: 'Footnotes',
     ein_lamo_michshol: {

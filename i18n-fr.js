@@ -107,7 +107,7 @@ window.I18N.fr = {
 
   article: {
     back: 'Retour à la bibliothèque',
-    publishedMeta: 'Publié par l’équipe · Mis à jour il y a un mois',
+    publishedMeta: 'Publié par l’équipe',
     placeholder: 'Cet article est en préparation. Le texte intégral sera publié plus tard, avec l’accord de l’auteur.',
     footnotesHeading: 'Notes',
     ein_lamo_michshol: {

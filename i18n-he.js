@@ -109,7 +109,7 @@ window.I18N.he = {
 
   article: {
     back: 'חזרה לספרייה',
-    publishedMeta: 'פורסם על־ידי הצוות · עודכן לאחרונה לפני חודש',
+    publishedMeta: 'פורסם על־ידי הצוות',
     placeholder: 'מאמר זה בהכנה. הסיפור האמיתי יפורסם בעתיד באישור הכותב.',
     footnotesHeading: 'הערות שוליים',
     ein_lamo_michshol: {
