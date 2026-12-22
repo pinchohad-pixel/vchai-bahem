@@ -233,6 +233,36 @@ window.LIBRARY_ARTICLES = {
       "professionalReference": true,
       "minutes": 5,
       "bodyKey": "katz_summary"
+    },
+    {
+      "id": "he-source-sheet-lo-yilbash",
+      "topic": "טרנסג׳נדר",
+      "media": "דף־מקורות",
+      "lang": "עברית",
+      "topicKey": "transgender",
+      "mediaKey": "source-page",
+      "langCode": "he",
+      "title": "גלגולו של איסור \"לא ילבש\" – מהמקרא לאחרונים",
+      "desc": "דף מקורות מאת אוהד פיין-אזולאי: שנים־עשר מקורות על איסור \"לא ילבש\" ועל מנהג התחפושות בפורים, מן הפסוק בספר דברים ועד הש\"ך. המקורות מובאים כפי שהם בדף המקורי, לפי סדרו.",
+      "attrKey": "author",
+      "author": "אוהד פיין-אזולאי",
+      "minutes": 3,
+      "bodyKey": "source_sheet_lo_yilbash"
+    },
+    {
+      "id": "he-source-sheet-marriage",
+      "topic": "זוגיות וקדושה",
+      "media": "דף־מקורות",
+      "lang": "עברית",
+      "topicKey": "marriage-and-sanctity",
+      "mediaKey": "source-page",
+      "langCode": "he",
+      "title": "חלות הנישואין בזוגיות גאה",
+      "desc": "דף מקורות מאת אוהד פיין-אזולאי: עשרים ואחד מקורות – מן התלמוד, המדרש, המקרא ומפרשיו, הרמב\"ם והטור – על איש ואשה, כתובה וקדושה. המקורות מובאים כפי שהם בדף המקורי, לפי סדרו.",
+      "attrKey": "author",
+      "author": "אוהד פיין-אזולאי",
+      "minutes": 7,
+      "bodyKey": "source_sheet_marriage"
     }
   ],
   "en": [
