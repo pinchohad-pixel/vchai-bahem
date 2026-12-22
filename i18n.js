@@ -7,8 +7,8 @@
      swapLocale()    — change the locale of a current route, keeping the page
      t(locale, key)  — read a string from I18N[locale] using a dotted path
 
-   Hebrew (he) and Yiddish (yi) are RTL; en/fr/es are LTR. Yiddish is
-   landing-only — only its 'landing' scope is populated.
+   Hebrew (he) and Yiddish (yi) are RTL; en/fr/es are LTR. All five are
+   full locales: every page exists in each of them.
 */
 
 window.LOCALE_META = {
@@ -16,7 +16,7 @@ window.LOCALE_META = {
   en: { code: 'en', dir: 'ltr', name: 'English',    displayFont: false, full: true },
   fr: { code: 'fr', dir: 'ltr', name: 'Français',   displayFont: false, full: true },
   es: { code: 'es', dir: 'ltr', name: 'Español',    displayFont: false, full: true },
-  yi: { code: 'yi', dir: 'rtl', name: 'ייִדיש', displayFont: true,  full: false },
+  yi: { code: 'yi', dir: 'rtl', name: 'ייִדיש', displayFont: true,  full: true },
 };
 
 window.I18N = {}; // populated by i18n-<locale>.js files
@@ -27,11 +27,12 @@ window.I18N = {}; // populated by i18n-<locale>.js files
      'library'     → { locale: 'he', page: 'library' }
      'en/home'     → { locale: 'en', page: 'home' }
      'fr/about'    → { locale: 'fr', page: 'about' }
-     'yi'          → { locale: 'yi', page: 'landing' }
+     'yi/home'     → { locale: 'yi', page: 'home' }
+     'yi'          → { locale: 'yi', page: 'home' }   (older links)
 */
 window.parseRoute = function parseRoute(route) {
   if (!route) return { locale: 'he', page: 'home' };
-  if (route === 'yi') return { locale: 'yi', page: 'landing' };
+  if (route === 'yi') return { locale: 'yi', page: 'home' };
   if (route.indexOf('/') === -1) return { locale: 'he', page: route };
   const parts = route.split('/');
   const locale = parts[0];
@@ -40,19 +41,14 @@ window.parseRoute = function parseRoute(route) {
 };
 
 window.buildRoute = function buildRoute(locale, page) {
-  if (locale === 'yi') return 'yi';
   if (locale === 'he') return page;
   return locale + '/' + page;
 };
 
-/* Swap locale while keeping the page. Yiddish always collapses to its
-   single landing route; coming back from yi to a full locale lands on home. */
+/* Swap locale while keeping the page. */
 window.swapLocale = function swapLocale(currentRoute, newLocale) {
   const { page } = window.parseRoute(currentRoute);
-  if (newLocale === 'yi') return 'yi';
-  // The Yiddish landing has no equivalent page elsewhere — go to home.
-  const target = (page === 'landing') ? 'home' : page;
-  return window.buildRoute(newLocale, target);
+  return window.buildRoute(newLocale, page);
 };
 
 /* Read a dotted-path string from I18N[locale]. Falls back to Hebrew, then

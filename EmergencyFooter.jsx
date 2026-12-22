@@ -35,7 +35,7 @@ function EmergencyFooter({ locale }) {
           </p>
           <ul className="vh-emergency__list">
             <li><a className="vh-emergency__link" href="tel:1201">{t(locale, 'emergency.eran')}</a></li>
-            <li><a className="vh-emergency__link" href="tel:18003633363">{t(locale, 'emergency.natal')}</a></li>
+            <li><a className="vh-emergency__link" href="tel:1800363363">{t(locale, 'emergency.natal')}</a></li>
             <li><a className="vh-emergency__link" href="tel:101">{t(locale, 'emergency.mda')}</a></li>
           </ul>
         </div>
@@ -51,15 +51,14 @@ function EmergencyFooter({ locale }) {
 }
 
 /* ─── Footer ───
-   Brand + one-line description, the site's pages, and a quiet bottom bar.
-   Yiddish is landing-only, so it lists no pages. */
+   Brand + one-line description, the site's pages, and a quiet bottom bar. */
 function Footer({ locale, onNavigate }) {
   const go = (id) => (e) => {
     e.preventDefault();
     if (onNavigate) onNavigate(id);
   };
 
-  const hasPages = locale !== 'yi';
+  const hasPages = true;
   /* The header's six pages, then privacy. (About and Professionals are already
      in the page list, so the footer's own copies of those links are not repeated.) */
   const links = [

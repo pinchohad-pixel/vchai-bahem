@@ -135,11 +135,7 @@ function App() {
   };
 
   const onLangChange = (newLocale) => {
-    // Switching to YI always lands on the YI landing.
-    if (newLocale === 'yi') { navigate('yi'); return; }
-    // Coming back from YI to anything else: land on home in that locale.
-    if (locale === 'yi') { navigate(buildRoute(newLocale, 'home')); return; }
-    // Otherwise keep the current page in the new locale.
+    // Keep the current page in the new locale.
     navigate(swapLocale(route, newLocale));
   };
 
@@ -165,20 +161,9 @@ function App() {
     if (el.scrollIntoView) el.scrollIntoView();
   };
 
-  /* Body per (locale, page). YI route uses the landing-only Landing.jsx. */
+  /* Body per (locale, page). */
   let body = null;
-  if (locale === 'yi') {
-    body = (
-      <React.Fragment>
-        <Hero locale="yi" onNavigate={(p) => navigate(buildRoute('he', p))} />
-        <Ticker
-          locale="yi"
-          onOpenArticle={(a) => openArticle(a, 'he')}
-        />
-        <Gates locale="yi" onNavigate={(p) => navigate(buildRoute('he', p))} />
-      </React.Fragment>
-    );
-  } else if (page === 'home') {
+  if (page === 'home') {
     body = (
       <React.Fragment>
         <Hero locale={locale} onNavigate={navigatePage} />

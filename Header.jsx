@@ -38,8 +38,8 @@ function Header({ currentPage, onNavigate, locale, onLangChange }) {
     { id: 'about', label: t(locale, 'header.nav.about') },
   ];
 
-  /* Yiddish is landing-only: no page links, so no navigation and no menu. */
-  const hasNav = locale !== 'yi';
+  /* Every locale has the full set of pages. */
+  const hasNav = true;
 
   /* Any navigation or language change closes the menu. */
   React.useEffect(() => { setMenuOpen(false); }, [currentPage, locale]);
@@ -101,7 +101,6 @@ function Header({ currentPage, onNavigate, locale, onLangChange }) {
     onNavigate(id);
   };
 
-  // On Yiddish (landing-only) the brand wordmark still navigates home logically.
   return (
     <header className={'vh-header' + (menuOpen ? ' is-menu-open' : '')}>
       <div className="container">
