@@ -235,6 +235,20 @@ window.LIBRARY_ARTICLES = {
       "bodyKey": "katz_summary"
     },
     {
+      "id": "he-source-sheet-vchai-bahem",
+      "topic": "משכב זכר",
+      "media": "דף־מקורות",
+      "lang": "עברית",
+      "topicKey": "mishkav-zachar",
+      "mediaKey": "source-page",
+      "langCode": "he",
+      "title": "וחי בהם – המקורות",
+      "desc": "ארבעה מקורות יסוד לכלל \"וחי בהם – ולא שימות בהם\": הפסוק, שתי סוגיות בתלמוד הבבלי, ופסק הרמב\"ם. המקורות מובאים כלשונם, בלי פירוש.",
+      "attrKey": "team",
+      "minutes": 2,
+      "bodyKey": "source_sheet_vchai_bahem"
+    },
+    {
       "id": "he-source-sheet-lo-yilbash",
       "topic": "טרנסג׳נדר",
       "media": "דף־מקורות",
@@ -263,20 +277,6 @@ window.LIBRARY_ARTICLES = {
       "author": "אוהד פיין-אזולאי",
       "minutes": 7,
       "bodyKey": "source_sheet_marriage"
-    },
-    {
-      "id": "he-source-sheet-vchai-bahem",
-      "topic": "משכב זכר",
-      "media": "דף־מקורות",
-      "lang": "עברית",
-      "topicKey": "mishkav-zachar",
-      "mediaKey": "source-page",
-      "langCode": "he",
-      "title": "וחי בהם – המקורות",
-      "desc": "ארבעה מקורות יסוד לכלל \"וחי בהם – ולא שימות בהם\": הפסוק, שתי סוגיות בתלמוד הבבלי, ופסק הרמב\"ם. המקורות מובאים כלשונם, בלי פירוש.",
-      "attrKey": "team",
-      "minutes": 2,
-      "bodyKey": "source_sheet_vchai_bahem"
     }
   ],
   "en": [
@@ -289,10 +289,10 @@ window.LIBRARY_ARTICLES = {
       "mediaKey": "text",
       "langCode": "en",
       "title": "And There Shall Be No Stumbling Block",
-      "desc": "A halakhic survey of the prohibition of mishkav zachar in Rashi, Tosafot, and the Rambam, with practical implications for our world. By Ohad Pein-Azoulay, head of the Anti–Conversion-Therapy Center.",
+      "desc": "A halakhic survey of the prohibition of mishkav zachar in Rashi, Tosafot, and the Rambam, with practical implications for our world. By Ohad Fine-Azoulay, head of the Anti–Conversion-Therapy Center.",
       "attrKey": "author",
       "minutes": 14,
-      "author": "Ohad Pein-Azoulay",
+      "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
     {
@@ -471,10 +471,10 @@ window.LIBRARY_ARTICLES = {
       "mediaKey": "text",
       "langCode": "fr",
       "title": "Et Il N’y Aura Pas d’Embûche",
-      "desc": "Survol halakhique de l’interdit de mishkav zakhar chez Rachi, les Tossafot et le Rambam, et de ses conséquences pratiques pour notre monde. Par Ohad Pein-Azoulay, à la tête du Centre de lutte contre les thérapies de conversion.",
+      "desc": "Survol halakhique de l’interdit de mishkav zakhar chez Rachi, les Tossafot et le Rambam, et de ses conséquences pratiques pour notre monde. Par Ohad Fine-Azoulay, à la tête du Centre de lutte contre les thérapies de conversion.",
       "attrKey": "author",
       "minutes": 11,
-      "author": "Ohad Pein-Azoulay",
+      "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
     {
@@ -653,10 +653,10 @@ window.LIBRARY_ARTICLES = {
       "mediaKey": "text",
       "langCode": "es",
       "title": "Y no Habrá para Ellos Tropiezo",
-      "desc": "Reseña halájica de la prohibición del mishkav zajar en Rashí, Tosafot y el Rambam, y de sus implicaciones prácticas para nuestro mundo. Por Ohad Pein-Azoulay, director del Centro contra las terapias de conversión.",
+      "desc": "Reseña halájica de la prohibición del mishkav zajar en Rashí, Tosafot y el Rambam, y de sus implicaciones prácticas para nuestro mundo. Por Ohad Fine-Azoulay, director del Centro contra las terapias de conversión.",
       "attrKey": "author",
       "minutes": 11,
-      "author": "Ohad Pein-Azoulay",
+      "author": "Ohad Fine-Azoulay",
       "bodyKey": "ein_lamo_michshol"
     },
     {
