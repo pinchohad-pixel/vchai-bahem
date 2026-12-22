@@ -837,7 +837,7 @@ window.I18N.en = {
         'We do not run third-party analytics such as Google Analytics or Meta Pixel. Internal statistics are collected in aggregate only (total visits per page, no identifiers).',
       ]},
     ],
-    updatedLine: 'Last updated: Adar II 5786. Open questions — privacy@vchaibahem.org',
+    updatedLine: 'Last updated: Tevet 5787. Open questions — privacy@vchaibahem.org',
   },
 
   emergency: {

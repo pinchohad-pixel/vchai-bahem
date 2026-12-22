@@ -914,6 +914,6 @@ window.I18N.yi = {
         ]
       }
     ],
-    "updatedLine": "לעצט דערהיינטיגט: אדר ב׳ תשפ״ו. אפענע שאלות — privacy@vchaibahem.org"
+    "updatedLine": "לעצט דערהיינטיגט: טבת תשפ״ז. אפענע שאלות — privacy@vchaibahem.org"
   },
 };

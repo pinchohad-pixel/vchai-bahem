@@ -836,7 +836,7 @@ window.I18N.fr = {
         'Nous n’utilisons aucune statistique tierce du type Google Analytics ou Meta Pixel. Les statistiques internes sont collectées de manière agrégée (total de visites par page, sans identifiants).',
       ]},
     ],
-    updatedLine: 'Dernière mise à jour : Adar II 5786. Questions ouvertes — privacy@vchaibahem.org',
+    updatedLine: 'Dernière mise à jour : Tevet 5787. Questions ouvertes — privacy@vchaibahem.org',
   },
 
   emergency: {

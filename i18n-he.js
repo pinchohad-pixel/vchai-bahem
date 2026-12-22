@@ -836,7 +836,7 @@ window.I18N.he = {
         'איננו מפעילים אנליטיקה צד שלישי כדוגמת Google Analytics או Meta Pixel. סטטיסטיקה פנימית נאספת ברמה מצרפית בלבד (סך־הכל ביקורים בעמוד, ללא מזהים).',
       ]},
     ],
-    updatedLine: 'עודכן לאחרונה: אדר ב׳ תשפ״ו. שאלות פתוחות — privacy@vchaibahem.org',
+    updatedLine: 'עודכן לאחרונה: טבת תשפ״ז. שאלות פתוחות — privacy@vchaibahem.org',
   },
 
   emergency: {

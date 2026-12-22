@@ -836,7 +836,7 @@ window.I18N.es = {
         'No utilizamos analítica de terceros como Google Analytics o Meta Pixel. La estadística interna se recoge solo de forma agregada (total de visitas por página, sin identificadores).',
       ]},
     ],
-    updatedLine: 'Última actualización: Adar II 5786. Preguntas abiertas — privacy@vchaibahem.org',
+    updatedLine: 'Última actualización: Tevet 5787. Preguntas abiertas — privacy@vchaibahem.org',
   },
 
   emergency: {
